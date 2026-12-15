@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS Band 8 in 14 Days</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f5f7fb;--card:#fff;--ink:#1c2333;--muted:#5d6678;--line:#e2e7f0;--brand:#2453c4;--brand-2:#1b3f97;--soft:#eaf0fd;--ok:#16794a;--ok-bg:#e4f5ec;--bad:#b42318;--bad-bg:#fdecea;--warn:#8a5a00;--warn-bg:#fff3d6;--r:12px}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.top{padding-top:12px}
+h1{font-size:1.25rem;margin:0}
+.sub{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+.tabs{display:flex;gap:2px;overflow-x:auto;padding-top:6px}
+.tabs button{border:0;background:none;padding:10px 12px;font:inherit;font-size:.92rem;color:var(--muted);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+.tabs button.active{color:var(--brand);border-bottom-color:var(--brand);font-weight:600}
+main.wrap{padding-top:20px;padding-bottom:60px}
+.row>.row{max-width:100%;min-width:0}
+.tab{display:none}.tab.active{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin-bottom:16px}
+.card h2{margin:0 0 8px;font-size:1.15rem}
+h3{font-size:1rem;margin:0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-bottom:16px}
+.grid>.card{margin-bottom:0}
+.muted{color:var(--muted)}.small{font-size:.88rem}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--brand);background:var(--brand);color:#fff;padding:8px 14px;border-radius:8px;font:inherit;font-size:.92rem;cursor:pointer}
+.btn:hover{background:var(--brand-2)}
+.btn.ghost{background:#fff;color:var(--brand)}
+.btn.ghost:hover{background:var(--soft)}
+.btn.rec{background:var(--bad);border-color:var(--bad)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.link{border:0;background:none;color:var(--brand);font:inherit;font-size:.88rem;cursor:pointer;padding:0 4px;white-space:nowrap}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select,input[type=text],input[type=number],input[type=date],textarea{font:inherit;font-size:.95rem;padding:8px 10px;border:1px solid #c9d1de;border-radius:8px;background:#fff;color:var(--ink);max-width:100%}
+textarea{width:100%;min-height:340px;line-height:1.7;resize:vertical}
+:focus-visible{outline:3px solid #9db6f0;outline-offset:1px}
+.pill{display:inline-block;background:var(--soft);color:var(--brand);font-weight:600;font-size:.8rem;padding:2px 10px;border-radius:99px}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar>span{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.big{font-size:2rem;font-weight:700;line-height:1.1}
+ul.tasks{list-style:none;padding:0;margin:8px 0 0}
+ul.tasks li{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:7px 0;border-top:1px solid var(--line)}
+ul.tasks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+ul.tasks input{margin-top:5px;width:17px;height:17px;flex:none}
+ul.tasks input:checked+span{color:var(--muted);text-decoration:line-through}
+.day{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.day.today{border:2px solid var(--brand);box-shadow:0 4px 18px rgba(36,83,196,.12)}
+.dayhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:4px}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.25rem;padding:3px 12px;border-radius:8px;background:var(--soft);color:var(--brand)}
+.timer.low{background:var(--warn-bg);color:var(--warn)}
+.timer.end{background:var(--bad-bg);color:var(--bad)}
+.q{padding:10px 0;border-top:1px solid var(--line)}
+.q select,.q input{margin-top:6px;width:100%;max-width:560px}
+.q.ok input,.q.ok select{border-color:var(--ok);background:var(--ok-bg)}
+.q.bad input,.q.bad select{border-color:var(--bad);background:var(--bad-bg)}
+.fb{font-size:.88rem;margin-top:4px}
+.fb .c{color:var(--ok);font-weight:600}.fb .x{color:var(--bad);font-weight:600}
+.instr{background:var(--soft);padding:8px 12px;border-radius:8px;font-size:.92rem;margin:14px 0 4px;font-weight:600}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.split>.card{margin-bottom:0}
+.passage{max-height:78vh;overflow:auto}
+.passage p{margin:0 0 12px}
+.par{display:inline-block;width:24px;color:var(--brand);font-weight:700}
+@media (max-width:860px){.split{grid-template-columns:1fr}.passage{max-height:none}}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f0f3f9}
+.note{background:var(--warn-bg);border-left:4px solid #e3b341;padding:10px 14px;border-radius:8px;font-size:.92rem}
+.okbox{background:var(--ok-bg);border-left:4px solid var(--ok);padding:10px 14px;border-radius:8px;font-size:.92rem}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fff}
+summary{cursor:pointer;font-weight:600}
+.flash{min-height:210px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:2px dashed #c9d1de;border-radius:14px;padding:24px;cursor:pointer;background:#fbfcff}
+.flash .w{font-size:1.8rem;font-weight:700}
+.cue{border:2px solid var(--ink);border-radius:10px;padding:14px 18px;background:#fffdf6}
+.cue table{margin-top:10px;max-width:560px}
+.score{font-weight:700}
+ol li,ul li{margin-bottom:4px}
+footer{color:var(--muted);font-size:.85rem;text-align:center;padding:20px 16px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <h1>IELTS Band 8 · 14-Day Prep</h1>
+    <p class="sub" id="subline"></p>
+  </div>
+  <nav class="wrap tabs" id="tabs" aria-label="Sections">
+    <button data-tab="home" class="active">Dashboard</button>
+    <button data-tab="plan">14-Day Plan</button>
+    <button data-tab="listening">Listening</button>
+    <button data-tab="reading">Reading</button>
+    <button data-tab="writing">Writing</button>
+    <button data-tab="speaking">Speaking</button>
+    <button data-tab="vocab">Vocabulary</button>
+    <button data-tab="guide">Band 8 Guide</button>
+    <button data-tab="calc">Band Calculator</button>
+  </nav>
+</header>
+
+<main class="wrap">
+
+<!-- ================= DASHBOARD ================= -->
+<section id="tab-home" class="tab active">
+  <div class="grid">
+    <div class="card">
+      <span class="pill" id="todayPill"></span>
+      <h2 id="todayTitle" style="margin-top:8px"></h2>
+      <p class="muted" id="todayGoal"></p>
+      <ul class="tasks" id="todayTasks"></ul>
+    </div>
+    <div class="card">
+      <h2>Your progress</h2>
+      <div class="big" id="progPct">0%</div>
+      <div class="bar" style="margin:8px 0"><span id="progBar"></span></div>
+      <p class="muted small" id="progText"></p>
+      <div class="row" style="margin-top:12px">
+        <label class="small">Plan start<br><input type="date" id="startDate"></label>
+        <label class="small">Exam date<br><input type="date" id="examDate"></label>
+      </div>
+      <p id="examLeft" style="margin-top:10px;font-weight:600"></p>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h2>Practice scores</h2>
+      <div id="scoreList" class="small"></div>
+    </div>
+    <div class="card">
+      <h2>What Band 8 takes</h2>
+      <table>
+        <tr><th>Module</th><th>Band 8 needs</th><th>Aim for</th></tr>
+        <tr><td>Listening</td><td>about 35–36 / 40</td><td>37+</td></tr>
+        <tr><td>Reading (Academic)</td><td>about 35–36 / 40</td><td>37+</td></tr>
+        <tr><td>Reading (General Training)</td><td>about 37–38 / 40</td><td>39+</td></tr>
+        <tr><td>Writing</td><td>all 4 criteria at 7.5–8</td><td>8</td></tr>
+        <tr><td>Speaking</td><td>all 4 criteria at 7.5–8</td><td>8</td></tr>
+      </table>
+      <p class="small muted" style="margin-top:8px">A common Band 8 profile: L 8.5 · R 8.5 · W 7.5 · S 7.5 → average 8.0. Strong Listening and Reading scores can make up for Writing, which is the hardest module to score 8 in.</p>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Mistake log</h2>
+    <p class="muted small">Note every mistake and the rule that fixes it. Reading this log again is the fastest way to improve. It saves automatically in this browser.</p>
+    <textarea id="mistakes" style="min-height:170px" placeholder="e.g. Listening: wrote 'container' but the answer was 'containers' → always check singular/plural&#10;Reading: chose FALSE when the passage said nothing → NOT GIVEN means no information at all"></textarea>
+  </div>
+</section>
+
+<!-- ================= PLAN ================= -->
+<section id="tab-plan" class="tab">
+  <div class="card">
+    <h2>14-day plan to Band 8</h2>
+    <p class="muted">Plan on 3–4 focused hours a day. In Week 1 you learn how each module is marked and fix the common mistakes. In Week 2 you practise under exam timing and work on your weakest skill. Tick each task when it's done. Today's card has a blue border.</p>
+    <button class="btn ghost" id="resetPlan">Reset all ticks</button>
+  </div>
+  <div class="grid" id="planList"></div>
+</section>
+
+<!-- ================= LISTENING ================= -->
+<section id="tab-listening" class="tab">
+  <div class="card">
+    <h2>Listening practice</h2>
+    <p class="muted small">Your browser's built-in voice reads the audio. In the real test you hear each recording only once, so read the questions first and then press Play without pausing. The transcript appears after you check your answers.</p>
+    <div class="row">
+      <select id="lSet" aria-label="Listening set"></select>
+      <label class="small">Speed
+        <select id="lRate"><option value="0.9">0.9× (easier)</option><option value="1" selected>1.0× (test-like)</option><option value="1.1">1.1× (harder)</option></select>
+      </label>
+      <button class="btn" id="lPlay">▶ Play</button>
+      <button class="btn ghost" id="lStop">■ Stop</button>
+      <span class="small muted" id="lPlays"></span>
+    </div>
+    <p id="lNote" class="small"></p>
+    <div id="lQuiz"></div>
+    <div class="row" style="margin-top:14px">
+      <button class="btn" id="lCheck">Check answers</button>
+      <button class="btn ghost" id="lReset">Clear</button>
+      <span class="score" id="lScore"></span>
+    </div>
+    <details id="lTransWrap" hidden><summary>Transcript: underline each paraphrase and distractor</summary><div id="lTrans" style="margin-top:8px"></div></details>
+  </div>
+
+  <div class="card">
+    <h2>Dictation drill: names, numbers, dates, prices</h2>
+    <p class="muted small">Part 1 is where most candidates lose easy marks. Write exactly what you hear. Capital letters don't matter, but spelling does.</p>
+    <div class="row">
+      <button class="btn" id="dNew">▶ New item</button>
+      <button class="btn ghost" id="dRepeat">↻ Repeat</button>
+      <span class="pill" id="dType">Press "New item"</span>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <input type="text" id="dInput" placeholder="Type what you hear" autocomplete="off" spellcheck="false" style="min-width:260px">
+      <button class="btn" id="dCheck">Check</button>
+    </div>
+    <p id="dFb" class="small"></p>
+    <p class="small muted" id="dStats"></p>
+  </div>
+</section>
+
+<!-- ================= READING ================= -->
+<section id="tab-reading" class="tab">
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <div class="row"><select id="rSet" aria-label="Reading passage"></select><span class="muted small" id="rKind"></span></div>
+      <div class="row"><span class="timer" id="rTimer">20:00</span><button class="btn" id="rStart">Start 20-min timer</button></div>
+    </div>
+    <p class="small muted" style="margin:8px 0 0">The real test gives you 60 minutes for 3 passages, so 20 minutes per passage is your target. Find the exact sentence that proves each answer.</p>
+  </div>
+  <div class="split">
+    <div class="card passage" id="rPassage"></div>
+    <div class="card">
+      <div id="rQuiz"></div>
+      <div class="row" style="margin-top:14px">
+        <button class="btn" id="rCheck">Check answers</button>
+        <button class="btn ghost" id="rReset">Clear</button>
+        <span class="score" id="rScore"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WRITING ================= -->
+<section id="tab-writing" class="tab">
+  <div class="card">
+    <h2>Writing practice</h2>
+    <div class="row">
+      <select id="wType" aria-label="Task type">
+        <option value="t2">Task 2: Essay (both tests)</option>
+        <option value="a1">Task 1: Academic (data report)</option>
+        <option value="g1">Task 1: General Training (letter)</option>
+      </select>
+      <select id="wPrompt" aria-label="Prompt"></select>
+      <button class="btn ghost" id="wRandom">🎲 Random prompt</button>
+    </div>
+    <div id="wPromptBox" class="cue" style="margin-top:12px"></div>
+  </div>
+  <div class="split">
+    <div class="card">
+      <div class="row" style="justify-content:space-between">
+        <div class="row"><span class="timer" id="wTimer">40:00</span><button class="btn" id="wStart">Start timer</button></div>
+        <span class="small" id="wCount">0 words</span>
+      </div>
+      <textarea id="wText" placeholder="Write your answer here. It saves automatically for each prompt." spellcheck="false" style="margin-top:10px"></textarea>
+      <p class="small muted">Spellcheck is off, as in the real computer-based test.</p>
+    </div>
+    <div class="card">
+      <h2>Band 8 self-check</h2>
+      <p class="small muted">Tick only what is clearly true. Any unticked box shows what to fix when you rewrite.</p>
+      <div id="wChecklist"></div>
+      <details><summary>Structure that works</summary><div id="wStructure" style="margin-top:8px"></div></details>
+      <details id="wModelWrap"><summary>Model answer (Band 8+)</summary><div id="wModel" style="margin-top:8px"></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SPEAKING ================= -->
+<section id="tab-speaking" class="tab">
+  <div class="grid">
+    <div class="card">
+      <h2>Part 1: Introduction (4–5 min)</h2>
+      <p class="muted small">Answer each question in 2–3 sentences: give the answer, a reason, then a detail or example. Avoid one-word answers and avoid long speeches.</p>
+      <button class="btn ghost" id="p1New">New questions</button>
+      <div id="p1List"></div>
+    </div>
+    <div class="card">
+      <h2>Record yourself</h2>
+      <p class="muted small">Record every answer and listen back. Count your long pauses, repeated words, grammar slips and words that sound unclear. This is how you find your Speaking weaknesses.</p>
+      <button class="btn" id="recBtn">● Record</button>
+      <p class="small" id="recMsg"></p>
+      <audio id="recAudio" controls hidden style="width:100%"></audio>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Part 2: Long turn (1 min to prepare, then up to 2 min talking)</h2>
+    <div class="row">
+      <button class="btn ghost" id="p2New">New cue card</button>
+      <button class="btn" id="p2Start">Start 1-min prep</button>
+      <span class="timer" id="p2Timer">01:00</span>
+      <span class="pill" id="p2Phase">Ready</span>
+    </div>
+    <div class="cue" id="p2Card" style="margin-top:12px"></div>
+    <h3 style="margin-top:18px">Part 3: Discussion (4–5 min)</h3>
+    <p class="muted small">These are abstract questions. Use this pattern: opinion → reason → example → the other side or a prediction.</p>
+    <ol id="p3List"></ol>
+  </div>
+  <div class="card">
+    <h2>Useful language for Band 8</h2>
+    <table>
+      <tr><th>Purpose</th><th>Phrases</th></tr>
+      <tr><td>Buying a moment</td><td>That's an interesting question. I haven't really thought about it before, but… · Let me think about that for a second…</td></tr>
+      <tr><td>Giving an opinion</td><td>As far as I'm concerned… · I'd say that… · I'm inclined to think that…</td></tr>
+      <tr><td>Speculating (Part 3)</td><td>I suspect that… · It's quite likely that… · I'd imagine that in the future…</td></tr>
+      <tr><td>Balancing</td><td>Having said that… · That said… · On the other hand…</td></tr>
+      <tr><td>Examples</td><td>Take my cousin, for instance… · A good example of this is…</td></tr>
+      <tr><td>Generalising</td><td>By and large… · On the whole… · Generally speaking…</td></tr>
+      <tr><td>Natural self-correction</td><td>…or rather… · What I mean is…</td></tr>
+      <tr><td>Idiomatic (only when natural)</td><td>it's not really my cup of tea · it turned out to be a blessing in disguise · it took me a while to get the hang of it</td></tr>
+    </table>
+    <p class="note" style="margin-top:12px">Memorised answers and idioms forced in where they don't fit lower your score. Examiners reward language that is natural and precise.</p>
+  </div>
+</section>
+
+<!-- ================= VOCAB ================= -->
+<section id="tab-vocab" class="tab">
+  <div class="card">
+    <h2>Topic vocabulary flashcards</h2>
+    <div class="row">
+      <select id="vTopic" aria-label="Topic"></select>
+      <label class="small"><input type="checkbox" id="vUnknown"> Only words I don't know yet</label>
+      <span class="small muted" id="vStats"></span>
+    </div>
+    <div class="flash" id="vCard" style="margin-top:12px" tabindex="0" role="button" aria-label="Flip card"></div>
+    <div class="row" style="margin-top:12px;justify-content:center">
+      <button class="btn ghost" id="vPrev">← Prev</button>
+      <button class="btn" id="vKnow">✓ Know it</button>
+      <button class="btn ghost" id="vAgain">↻ Again</button>
+      <button class="btn ghost" id="vNext">Next →</button>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Band 6 → Band 8 upgrades</h2>
+    <table>
+      <tr><th>Instead of…</th><th>Try…</th></tr>
+      <tr><td>very important</td><td>crucial · vital · of paramount importance</td></tr>
+      <tr><td>a lot of people</td><td>a significant proportion of people · a great many people</td></tr>
+      <tr><td>bad effects</td><td>detrimental effects · adverse consequences</td></tr>
+      <tr><td>good for</td><td>beneficial to · conducive to</td></tr>
+      <tr><td>I think</td><td>I would contend that · I firmly believe that</td></tr>
+      <tr><td>a big problem</td><td>a pressing issue · a serious concern</td></tr>
+      <tr><td>solve a problem</td><td>tackle · address · alleviate</td></tr>
+      <tr><td>because of</td><td>owing to · as a result of</td></tr>
+      <tr><td>nowadays</td><td>in recent years · increasingly</td></tr>
+      <tr><td>shows (Task 1)</td><td>illustrates · compares · gives information about</td></tr>
+      <tr><td>went up a lot</td><td>rose sharply · surged · climbed significantly</td></tr>
+      <tr><td>went down a bit</td><td>dipped slightly · declined marginally</td></tr>
+    </table>
+    <p class="small muted" style="margin-top:8px">A precise word beats a rare one. Use a less common word only if you're sure of its meaning and the words it goes with.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h2>Linking words</h2>
+      <table>
+        <tr><td>Adding</td><td>Furthermore · Moreover · In addition</td></tr>
+        <tr><td>Contrast</td><td>However · Nevertheless · whereas · By contrast</td></tr>
+        <tr><td>Result</td><td>Consequently · As a result · Therefore</td></tr>
+        <tr><td>Example</td><td>For instance · A case in point is · notably</td></tr>
+        <tr><td>Concession</td><td>Admittedly · While it is true that… · Although</td></tr>
+        <tr><td>Concluding</td><td>In conclusion · On balance · All things considered</td></tr>
+      </table>
+      <p class="note" style="margin-top:10px">Too many linking words lower your Coherence score. Also link with reference words such as <i>this trend</i>, <i>such measures</i> and <i>these factors</i>.</p>
+    </div>
+    <div class="card">
+      <h2>Task 1 trend and comparison language</h2>
+      <table>
+        <tr><td>Up</td><td>rise · increase · climb · surge · soar</td></tr>
+        <tr><td>Down</td><td>fall · decline · drop · plummet</td></tr>
+        <tr><td>No change</td><td>remain stable · level off · plateau at</td></tr>
+        <tr><td>Up and down</td><td>fluctuate · peak at · hit a low of</td></tr>
+        <tr><td>How much</td><td>sharply · steadily · gradually · slightly · marginally</td></tr>
+        <tr><td>Comparing</td><td>twice as many as · compared with · respectively · the highest/lowest · by contrast</td></tr>
+        <tr><td>Proportions</td><td>a quarter · just under half · the vast majority · a tiny fraction</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GUIDE ================= -->
+<section id="tab-guide" class="tab">
+  <div class="card">
+    <h2>Test format</h2>
+    <table>
+      <tr><th>Module</th><th>Content</th><th>Time</th><th>Key facts</th></tr>
+      <tr><td>Listening</td><td>4 parts, 40 questions</td><td>about 30 min</td><td>The same for Academic and General Training. You hear each recording once. Parts get harder: 1 is an everyday conversation, 2 a monologue, 3 a discussion between students, 4 a lecture.</td></tr>
+      <tr><td>Reading</td><td>3 sections, 40 questions</td><td>60 min</td><td>Academic has 3 long academic passages. General Training has everyday texts, work texts, then one long text. There is no extra time to transfer answers.</td></tr>
+      <tr><td>Writing</td><td>2 tasks</td><td>60 min</td><td>Task 1: 150+ words in about 20 min. Task 2: 250+ words in about 40 min. Task 2 is worth twice as much as Task 1.</td></tr>
+      <tr><td>Speaking</td><td>3 parts</td><td>11–14 min</td><td>A live interview with an examiner, in person or by video call. It may be on a different day from the other modules.</td></tr>
+    </table>
+    <p class="note" style="margin-top:12px">Since mid-2026 IELTS has been taken on computer in most places, as the paper-based test is being withdrawn. Some centres let you write the Writing test on paper. On computer you type Listening answers while you listen, and there is no 10-minute transfer time. Check the exact format with your test centre.</p>
+  </div>
+
+  <div class="card">
+    <h2>Listening: Band 8 is about 35–36 / 40</h2>
+    <ul>
+      <li><b>Predict before you listen.</b> Use the reading time to decide what kind of answer each gap needs: a number, a name, a noun, a plural.</li>
+      <li><b>Answers come in order.</b> If you miss one, let it go at once and catch the next.</li>
+      <li><b>Wait for the final answer.</b> Speakers often correct themselves, for example "the 14th… no, sorry, the 21st". Write the last version you hear.</li>
+      <li><b>Expect paraphrase.</b> The question may say "cheapest" while the speaker says "it won't cost you much".</li>
+      <li><b>Obey the word limit.</b> If the limit is "ONE WORD AND/OR A NUMBER", write only the key word, not "a container".</li>
+      <li><b>Spelling and plurals count.</b> One wrong letter makes the answer wrong.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Reading: Band 8 is about 35–36 (Academic) or 37–38 (GT) / 40</h2>
+    <ul>
+      <li><b>Skim first, then scan.</b> Spend about 2 minutes on the structure of the passage, then go question by question.</li>
+      <li>Most question types follow the order of the passage. Matching headings, matching information and matching features do not.</li>
+      <li><b>TRUE</b> means the passage says the same thing. <b>FALSE</b> means it says the opposite. <b>NOT GIVEN</b> means it gives no information. Never use your own knowledge.</li>
+      <li><b>Watch qualifiers</b> such as <i>all, some, never, rarely, only, mainly</i>. "Rarely needed" is not the same as "never used".</li>
+      <li><b>Matching headings:</b> match the main idea of the whole paragraph, not one keyword in it.</li>
+      <li><b>Completion questions:</b> copy the words exactly from the passage, then check the spelling and the word limit.</li>
+      <li>Keep to 20 minutes per passage. Never leave an answer blank, because a wrong answer loses no marks.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Writing: what Band 8 looks like</h2>
+    <table>
+      <tr><th>Criterion</th><th>Band 8 means</th></tr>
+      <tr><td>Task Response / Achievement</td><td>Every part of the task is covered well. Your position is clear and runs through the essay, and ideas are relevant, extended and supported. Task 1 has a clear overview.</td></tr>
+      <tr><td>Coherence &amp; Cohesion</td><td>Ideas follow a logical order. Linking is used well and doesn't stand out. Each paragraph has a clear purpose.</td></tr>
+      <tr><td>Lexical Resource</td><td>A wide range of vocabulary used fluently and precisely, including less common words and collocations. Only occasional slips in word choice or spelling.</td></tr>
+      <tr><td>Grammatical Range &amp; Accuracy</td><td>A wide range of structures, and most sentences have no errors. Errors are rare and minor.</td></tr>
+    </table>
+    <ul style="margin-top:12px">
+      <li>Plan Task 2 for 5 minutes: your position, two main ideas, and a specific example for each.</li>
+      <li>Consider doing Task 2 first, because it is worth twice as much.</li>
+      <li>Aim for 270–320 words in Task 2 and 160–190 in Task 1. Writing more than this doesn't earn marks.</li>
+      <li>Rephrase the prompt in your own words. Avoid memorised openings like "In this day and age".</li>
+      <li>Keep 3 minutes to proofread for articles, plurals, subject–verb agreement and punctuation.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Speaking: what Band 8 looks like</h2>
+    <table>
+      <tr><th>Criterion</th><th>Band 8 means</th></tr>
+      <tr><td>Fluency &amp; Coherence</td><td>You speak fluently and repeat or correct yourself only occasionally. When you pause, it's to think about content, not to search for words. Topics are developed logically.</td></tr>
+      <tr><td>Lexical Resource</td><td>A wide vocabulary used easily and flexibly for precise meaning. Idiomatic language is used well, with only occasional mistakes. You paraphrase easily.</td></tr>
+      <tr><td>Grammatical Range &amp; Accuracy</td><td>A wide range of structures used flexibly, and most sentences have no errors.</td></tr>
+      <tr><td>Pronunciation</td><td>Easy to understand all the time. Your accent has little effect, and you use stress and intonation well.</td></tr>
+    </table>
+    <ul style="margin-top:12px">
+      <li>In Part 2, speak for the full 2 minutes. Use the bullet points as your outline, and add a short story with real details.</li>
+      <li>In Part 3, use this pattern: opinion → reason → example → contrast or prediction.</li>
+      <li>You can ask the examiner to repeat a question. This doesn't lower your score.</li>
+      <li>Your accent is not the problem. Unclear word stress and flat intonation are. Practise by shadowing native speakers.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Test-day checklist</h2>
+    <ul>
+      <li>Bring the same ID document you used to register.</li>
+      <li>Arrive early. Phones, watches and bags stay outside the test room.</li>
+      <li>Listening: read ahead in every gap, and use the review time at the end to check spelling.</li>
+      <li>Reading: watch the clock and answer every question.</li>
+      <li>Writing: Task 1 takes about 20 minutes and Task 2 about 40. Proofread both.</li>
+      <li>Speaking: talk to the examiner as you would in a conversation. A short pause to think is fine.</li>
+      <li>Don't study anything new the day before. Sleep well.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= CALCULATOR ================= -->
+<section id="tab-calc" class="tab">
+  <div class="card">
+    <h2>Band score calculator</h2>
+    <p class="muted small">Raw-score conversions are approximate, because the official table varies slightly between test versions.</p>
+    <div class="grid" style="margin-bottom:0">
+      <label>Listening correct (0–40)<br><input type="number" id="cL" min="0" max="40" value="36"></label>
+      <label>Reading correct (0–40)<br><input type="number" id="cR" min="0" max="40" value="36"></label>
+      <label>Reading test<br><select id="cRType"><option value="ac">Academic</option><option value="gt">General Training</option></select></label>
+      <label>Writing band<br><select id="cW"></select></label>
+      <label>Speaking band<br><select id="cS"></select></label>
+    </div>
+    <table style="margin-top:16px">
+      <tr><th>Listening</th><th>Reading</th><th>Writing</th><th>Speaking</th><th>Overall</th></tr>
+      <tr><td id="oL"></td><td id="oR"></td><td id="oW"></td><td id="oS"></td><td id="oO" class="score"></td></tr>
+    </table>
+    <p id="cMsg" style="margin-top:12px"></p>
+  </div>
+  <div class="card">
+    <h2>How the overall band is rounded</h2>
+    <p>The overall band is the average of the four module bands, rounded to the nearest half band. An average ending in .25 rounds up to .5, and one ending in .75 rounds up to the next whole band.</p>
+    <p class="small muted">Examples: 7.875 → 8.0 · 7.75 → 8.0 · 7.625 → 7.5 · 7.25 → 7.5 · 7.125 → 7.0</p>
+  </div>
+</section>
+
+</main>
+<footer>All practice passages, recordings and model answers were written for this app. For full mock tests, also use the free official practice tests from IELTS, the British Council and IDP.</footer>
+
+<script>
+/* ================= HELPERS ================= */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const rnd = n => Math.floor(Math.random() * n);
+const store = {
+  get(k, d) { try { const v = localStorage.getItem('ielts14:' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem('ielts14:' + k, JSON.stringify(v)); } catch (e) { /* storage unavailable: app still works for this visit */ } }
+};
+const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const todayISO = () => iso(new Date());
+const addDays = (s, n) => { const d = new Date(s + 'T00:00'); d.setDate(d.getDate() + n); return iso(d); };
+const dayDiff = (a, b) => Math.round((new Date(b + 'T00:00') - new Date(a + 'T00:00')) / 86400000);
+const niceDate = s => new Date(s + 'T00:00').toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' });
+// Lenient answer comparison: case, punctuation, spaces and a leading article are ignored
+const cmpKey = s => String(s).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9.]+/g, ' ').trim().replace(/^(a|an|the) /, '').replace(/ /g, '');
+
+function makeTimer(display, onEnd) {
+  let id = null, left = 0;
+  const show = () => {
+    display.textContent = String(Math.floor(left / 60)).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0');
+    display.classList.toggle('low', left > 0 && left <= 60);
+    display.classList.toggle('end', left <= 0);
+  };
+  return {
+    start(sec) { this.stop(); left = sec; show(); id = setInterval(() => { left--; show(); if (left <= 0) { this.stop(); display.textContent = "Time's up"; if (onEnd) onEnd(); } }, 1000); },
+    stop() { clearInterval(id); id = null; },
+    reset(sec) { this.stop(); left = sec; show(); display.classList.remove('end', 'low'); }
+  };
+}
+
+/* ================= TABS ================= */
+function go(tab) {
+  if (!$('#tab-' + tab)) tab = 'home';
+  $$('.tab').forEach(s => s.classList.toggle('active', s.id === 'tab-' + tab));
+  $$('#tabs button').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+  window.scrollTo(0, 0);
+  store.set('tab', tab);
+}
+$('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) go(b.dataset.tab); });
+document.addEventListener('click', e => { const g = e.target.closest('[data-go]'); if (g) go(g.dataset.go); });
+
+/* ================= 14-DAY PLAN ================= */
+const PLAN = [
+  { day: 1, title: 'Diagnostic & test format', focus: 'All skills', goal: 'Find your starting level so the next 13 days target your real weaknesses.', tasks: [
+    ['Read the test format and Band 8 criteria', 'guide'],
+    ['Listening Set 1: play it once, no pausing, then check', 'listening'],
+    ['Reading Passage 1 with the strict 20-minute timer', 'reading'],
+    ['Write one Task 2 essay in 40 minutes (any prompt)', 'writing'],
+    ['Speaking: one Part 2 cue card, recorded and played back', 'speaking'],
+    ['Write your three weakest areas in the Mistake Log', 'home']] },
+  { day: 2, title: 'Listening foundations', focus: 'Listening', goal: 'Stop losing marks on spelling, numbers and distractors. These are the easiest Band 8 points.', tasks: [
+    ['Read the Listening strategies', 'guide'],
+    ['Dictation drill: 25 items, aim for 23+ correct', 'listening'],
+    ['Replay Set 1 at 0.9× with the transcript; mark every correction and distractor', 'listening'],
+    ['Shadowing: repeat Set 1 sentence by sentence (15 min)', 'listening'],
+    ['Flashcards: Environment and Technology', 'vocab']] },
+  { day: 3, title: 'Reading: skimming, scanning, T/F/NG', focus: 'Reading', goal: 'Find answers fast and decide TRUE / FALSE / NOT GIVEN with evidence.', tasks: [
+    ['Read the Reading strategies', 'guide'],
+    ['Redo Passage 1: for every answer, find the exact evidence sentence', 'reading'],
+    ['Passage 2 with the strict 20-minute timer', 'reading'],
+    ['Log every wrong answer and the trap that caught you', 'home'],
+    ['Flashcards: Education and Health', 'vocab']] },
+  { day: 4, title: 'Writing Task 2: structure & ideas', focus: 'Writing', goal: 'Master the main essay types and a clear four-paragraph structure.', tasks: [
+    ['Study the Band 8 Writing criteria and the model essay', 'writing'],
+    ['Plan 3 different Task 2 prompts in 5 minutes each', 'writing'],
+    ['Write one full Task 2 essay in 40 minutes', 'writing'],
+    ['Self-check with the Band 8 checklist; rewrite your weakest paragraph', 'writing'],
+    ['Learn the Band 6 → Band 8 upgrades', 'vocab']] },
+  { day: 5, title: 'Writing Task 1', focus: 'Writing', goal: 'Write a clear overview and choose the key features. These two things limit most Task 1 scores.', tasks: [
+    ['Read the Task 1 model answer and study its overview', 'writing'],
+    ['Write an Academic report (or a GT letter) in 20 minutes', 'writing'],
+    ['Write overview sentences for the other two practice tables', 'writing'],
+    ['Learn the trend and comparison language', 'vocab']] },
+  { day: 6, title: 'Speaking: Parts 1, 2 and 3', focus: 'Speaking', goal: 'Extend your answers naturally and speak for the full 2 minutes in Part 2.', tasks: [
+    ['Read the Speaking strategies', 'guide'],
+    ['Part 1: answer 12 questions aloud, 2–3 sentences each', 'speaking'],
+    ['Part 2: three cue cards with the timers, all recorded', 'speaking'],
+    ['Part 3: 6 questions using opinion → reason → example → contrast', 'speaking'],
+    ['Flashcards: Work and Society', 'vocab']] },
+  { day: 7, title: 'Week 1 review & mini mock', focus: 'All skills', goal: 'Measure your progress and choose your 3 targets for Week 2.', tasks: [
+    ['Listening Set 2: once only, no pausing', 'listening'],
+    ['Retake Passage 1 or 2 without looking at old answers, 20 min', 'reading'],
+    ['Writing: Task 1 + Task 2 back to back in 60 minutes', 'writing'],
+    ['Review the Mistake Log and pick 3 targets for Week 2', 'home'],
+    ['Review every flashcard you marked "Again"', 'vocab']] },
+  { day: 8, title: 'Listening: Parts 3 & 4', focus: 'Listening', goal: 'Follow academic talks, multiple choice with paraphrase, and technical spelling.', tasks: [
+    ['Redo Listening Set 2 at 1.1× speed', 'listening'],
+    ['List every paraphrase between the Set 2 questions and the transcript', 'listening'],
+    ['Dictation drill: 25 more items', 'listening'],
+    ['One full official Listening practice test (free from IELTS / British Council / IDP)', ''],
+    ['Flashcards: Cities & transport, Crime & government', 'vocab']] },
+  { day: 9, title: 'Reading: headings, summaries, speed', focus: 'Reading', goal: 'Beat the clock: 3 passages in 60 minutes with time to check.', tasks: [
+    ['Headings drill: redo Passage 1 Q1–5 reading only first and last sentences', 'reading'],
+    ['One full official Reading practice test, strictly 60 minutes', ''],
+    ['Sort mistakes: keyword missed, paraphrase missed, or T/F/NG confusion?', 'home'],
+    ['Read one quality article and note 10 new collocations', 'vocab']] },
+  { day: 10, title: 'Writing: vocabulary & grammar range', focus: 'Writing', goal: 'Lift Lexical Resource and Grammar to Band 8 with precise, varied language.', tasks: [
+    ['Rewrite your Day 4 essay with a conditional, a relative clause and a passive', 'writing'],
+    ['Replace 8 basic words in it with precise collocations', 'vocab'],
+    ['A new Task 2 essay type in 40 minutes', 'writing'],
+    ['Log grammar errors you make more than once', 'home']] },
+  { day: 11, title: 'Speaking: fluency & pronunciation', focus: 'Speaking', goal: 'Sound natural with fewer pauses, clear word stress and varied intonation.', tasks: [
+    ['Full speaking mock (Part 1, Part 2 card, Part 3), recorded', 'speaking'],
+    ['Listen back: count hesitations, repeated words and grammar slips', 'speaking'],
+    ['Shadow a 2-minute English news or podcast clip, copying stress and intonation', ''],
+    ['Re-record the same Part 2 card and compare', 'speaking']] },
+  { day: 12, title: 'Full mock test', focus: 'All skills', goal: 'Simulate test day under strict timing.', tasks: [
+    ['Official practice test: Listening → Reading → Writing, no breaks', ''],
+    ['Speaking mock with the timers (or a friend as examiner)', 'speaking'],
+    ['Convert your scores with the Band Calculator', 'calc'],
+    ['Log every mistake from the mock', 'home']] },
+  { day: 13, title: 'Fix your weakest skill', focus: 'Weakest skill', goal: 'Spend the day on the module your mock showed was lowest.', tasks: [
+    ['Redo the mock questions you got wrong, untimed, and find out why', 'home'],
+    ['2 hours of extra practice on your weakest module', ''],
+    ['One more Task 2 essay in 40 minutes', 'writing'],
+    ['Review flashcards marked "Again"', 'vocab']] },
+  { day: 14, title: 'Light review & test-day prep', focus: 'Confidence', goal: 'Rest, review the key points, and go into the test calm.', tasks: [
+    ['Read the test-day checklist', 'guide'],
+    ['Read your whole Mistake Log one last time', 'home'],
+    ['Light practice: 10 dictation items + one Part 2 card', 'listening'],
+    ['Prepare your ID, route and timings; sleep early', '']] }
+];
+
+let start = store.get('start', null);
+if (!start) { start = todayISO(); store.set('start', start); }
+let done = store.get('done', {});
+const currentDay = () => Math.min(14, Math.max(1, dayDiff(start, todayISO()) + 1));
+const totalTasks = PLAN.reduce((n, d) => n + d.tasks.length, 0);
+
+function taskHTML(d) {
+  return d.tasks.map((t, i) => {
+    const id = 'd' + d.day + 't' + i;
+    return `<li><label><input type="checkbox" data-task="${id}" ${done[id] ? 'checked' : ''}><span>${esc(t[0])}</span></label>${t[1] ? `<button class="link" data-go="${t[1]}">Open →</button>` : ''}</li>`;
+  }).join('');
+}
+function renderToday() {
+  const d = PLAN[currentDay() - 1];
+  $('#todayPill').textContent = `Today · Day ${d.day} of 14 · ${d.focus}`;
+  $('#todayTitle').textContent = d.title;
+  $('#todayGoal').textContent = d.goal;
+  $('#todayTasks').innerHTML = taskHTML(d);
+}
+function renderPlan() {
+  const cd = currentDay();
+  $('#planList').innerHTML = PLAN.map(d => `
+    <div class="day ${d.day === cd ? 'today' : ''}">
+      <div class="dayhead"><span class="pill">Day ${d.day}</span><span class="small muted">${niceDate(addDays(start, d.day - 1))} · ${esc(d.focus)}</span></div>
+      <h3>${esc(d.title)}</h3>
+      <p class="small muted" style="margin:4px 0 0">${esc(d.goal)}</p>
+      <ul class="tasks">${taskHTML(d)}</ul>
+    </div>`).join('');
+}
+function renderProgress() {
+  const n = Object.keys(done).filter(k => done[k]).length;
+  const pct = Math.round(n / totalTasks * 100);
+  $('#progPct').textContent = pct + '%';
+  $('#progBar').style.width = pct + '%';
+  $('#progText').textContent = `${n} of ${totalTasks} tasks done · Day ${currentDay()} of 14`;
+  $('#subline').textContent = `Day ${currentDay()} of 14 · ${pct}% of tasks done`;
+}
+function renderExam() {
+  const exam = store.get('exam', addDays(start, 14));
+  $('#startDate').value = start;
+  $('#examDate').value = exam;
+  const left = dayDiff(todayISO(), exam);
+  $('#examLeft').textContent = left > 1 ? `${left} days until your exam` : left === 1 ? 'Your exam is tomorrow. Rest well!' : left === 0 ? 'Exam day. You have prepared for this. Good luck!' : 'Exam date has passed. Set a new date if you are retaking.';
+}
+function renderAllPlan() { renderToday(); renderPlan(); renderProgress(); renderExam(); }
+
+document.addEventListener('change', e => {
+  const id = e.target.dataset && e.target.dataset.task;
+  if (!id) return;
+  done[id] = e.target.checked;
+  store.set('done', done);
+  $$(`[data-task="${id}"]`).forEach(c => { c.checked = e.target.checked; });
+  renderProgress();
+});
+$('#startDate').addEventListener('change', e => { if (e.target.value) { start = e.target.value; store.set('start', start); renderAllPlan(); } });
+$('#examDate').addEventListener('change', e => { if (e.target.value) { store.set('exam', e.target.value); renderExam(); } });
+$('#resetPlan').addEventListener('click', () => { if (confirm('Untick every task in the plan?')) { done = {}; store.set('done', done); renderAllPlan(); } });
+$('#mistakes').value = store.get('mistakes', '');
+$('#mistakes').addEventListener('input', e => store.set('mistakes', e.target.value));
+
+/* ================= SCORES ================= */
+const SCORE_NAMES = { L1: 'Listening Set 1', L2: 'Listening Set 2', R1: 'Reading Passage 1', R2: 'Reading Passage 2' };
+const L_TABLE = [[39, 9], [37, 8.5], [35, 8], [32, 7.5], [30, 7], [26, 6.5], [23, 6], [18, 5.5], [16, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5], [1, 2], [0, 0]];
+const AC_TABLE = [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5], [1, 2], [0, 0]];
+const GT_TABLE = [[40, 9], [39, 8.5], [37, 8], [36, 7.5], [34, 7], [32, 6.5], [30, 6], [27, 5.5], [23, 5], [19, 4.5], [15, 4], [12, 3.5], [9, 3], [6, 2.5], [1, 2], [0, 0]];
+const conv = (table, raw) => table.find(([m]) => raw >= m)[1];
+function overallBand(bands) {
+  const avg = bands.reduce((a, b) => a + b, 0) / bands.length;
+  const whole = Math.floor(avg), frac = avg - whole + 1e-9;
+  return frac < 0.25 ? whole : frac < 0.75 ? whole + 0.5 : whole + 1;
+}
+const fmtBand = b => b.toFixed(1);
+function renderScores() {
+  const s = store.get('scores', {});
+  const d = store.get('drill', { n: 0, ok: 0 });
+  const rows = Object.keys(SCORE_NAMES).filter(k => s[k]).map(k => {
+    const x = s[k], raw40 = Math.round(x.s / x.t * 40);
+    const band = conv(k[0] === 'L' ? L_TABLE : AC_TABLE, raw40);
+    return `<tr><td>${SCORE_NAMES[k]}</td><td>${x.s}/${x.t}</td><td>≈ ${fmtBand(band)}</td><td class="muted">${niceDate(x.d)}</td></tr>`;
+  });
+  if (d.n) rows.push(`<tr><td>Dictation drill</td><td>${d.ok}/${d.n}</td><td>${Math.round(d.ok / d.n * 100)}%</td><td></td></tr>`);
+  $('#scoreList').innerHTML = rows.length
+    ? `<table><tr><th>Practice</th><th>Score</th><th>Band*</th><th>Last</th></tr>${rows.join('')}</table><p class="muted" style="margin-top:6px">*Short sets give only a rough band estimate. Use full official tests for a real one.</p>`
+    : '<p class="muted">No scores yet. Start with Listening Set 1.</p>';
+}
+
+/* ================= QUIZ ENGINE (Listening + Reading) ================= */
+const sel = (q, options, correct, explain) => ({ q, type: 'select', options, ans: [correct], explain });
+const mc = (q, options, i, explain) => sel(q, options, options[i], explain);
+const TFNG = ['TRUE', 'FALSE', 'NOT GIVEN'];
+const tfng = (q, a, explain) => sel(q, TFNG, a, explain);
+const txt = (q, ans, explain) => ({ q, type: 'text', ans, explain });
+
+function renderQuiz(box, groups) {
+  let n = 0;
+  box.innerHTML = groups.map(g =>
+    `<div class="instr">${g.instr}</div>` + (g.box ? `<p class="small"><b>Word box:</b> ${g.box.map(esc).join(' · ')}</p>` : '') +
+    g.qs.map(q => {
+      const i = n++;
+      const ctrl = q.type === 'select'
+        ? `<select data-qi="${i}" aria-label="Answer ${i + 1}"><option value="">Choose…</option>${q.options.map(o => `<option>${esc(o)}</option>`).join('')}</select>`
+        : `<input type="text" data-qi="${i}" aria-label="Answer ${i + 1}" autocomplete="off" spellcheck="false">`;
+      return `<div class="q"><div><b>${i + 1}.</b> ${q.q}</div>${ctrl}<div class="fb"></div></div>`;
+    }).join('')
+  ).join('');
+}
+function checkQuiz(box, groups, key) {
+  const qs = groups.flatMap(g => g.qs);
+  let s = 0;
+  $$('[data-qi]', box).forEach(el => {
+    const q = qs[+el.dataset.qi], wrap = el.closest('.q'), v = el.value.trim();
+    const ws = s => s.replace(/\s+/g, ' ').trim(); // browsers collapse spaces in <option> values
+    const ok = !!v && (q.type === 'select' ? ws(v) === ws(q.ans[0]) : q.ans.some(a => cmpKey(a) === cmpKey(v)));
+    if (ok) s++;
+    wrap.classList.toggle('ok', ok);
+    wrap.classList.toggle('bad', !ok);
+    $('.fb', wrap).innerHTML = (ok ? '<span class="c">✓ Correct</span>' : `<span class="x">✗ Answer: ${esc(q.ans[0])}</span>`) + (q.explain ? ' · ' + esc(q.explain) : '');
+  });
+  const scores = store.get('scores', {});
+  scores[key] = { s, t: qs.length, d: todayISO() };
+  store.set('scores', scores);
+  renderScores();
+  return `Score: ${s} / ${qs.length}`;
+}
+function clearQuiz(box) {
+  $$('[data-qi]', box).forEach(el => { el.value = ''; const w = el.closest('.q'); w.classList.remove('ok', 'bad'); $('.fb', w).innerHTML = ''; });
+}
+
+/* ================= SPEECH (browser text-to-speech) ================= */
+const hasTTS = 'speechSynthesis' in window;
+let VOICES = [];
+function loadVoices() {
+  VOICES = speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang));
+  VOICES.sort((a, b) => (b.lang === 'en-GB') - (a.lang === 'en-GB'));
+}
+if (hasTTS) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+function speakLines(lines, rate, onDone) {
+  if (!hasTTS) return;
+  speechSynthesis.cancel();
+  const vA = VOICES[0], vB = VOICES[1] || VOICES[0];
+  // Split into sentences: some browsers cut off very long utterances
+  const parts = [];
+  lines.forEach(([who, text]) => (text.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [text]).forEach(s => parts.push([who, s.trim()])));
+  setTimeout(() => parts.forEach(([who, s], i) => {
+    const u = new SpeechSynthesisUtterance(s);
+    u.rate = rate;
+    const v = who === 'B' ? vB : vA;
+    if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB';
+    if (who === 'B' && vB === vA) u.pitch = 0.75;
+    if (i === parts.length - 1 && onDone) u.onend = onDone;
+    speechSynthesis.speak(u);
+  }), 60);
+}
+
+/* ================= LISTENING ================= */
+const LISTENING = [
+  { id: 'L1', title: 'Set 1: Part 1 style (booking a cookery course)', speakers: { A: 'Receptionist', B: 'David' },
+    note: 'An everyday phone conversation. Listen for self-corrections and distractors.',
+    script: [
+      ['A', 'Good morning, Riverside Community Centre, Anna speaking. How can I help?'],
+      ['B', "Hello. I'd like to sign up for one of your evening cookery courses, please."],
+      ['A', 'Certainly. Let me just open the booking form. Could I have your name, please?'],
+      ['B', "Yes, it's David Marsh."],
+      ['A', 'Is that M, A, R, S, H?'],
+      ['B', "That's right."],
+      ['A', 'And a contact phone number?'],
+      ['B', "Sure. It's 0 7 9 4 5, 3 1 8, 2 7 0. Oh, sorry, the last part is 2 6 0, not 2 7 0."],
+      ['A', 'No problem. So that is 0 7 9 4 5, 3 1 8, 2 6 0.'],
+      ['B', 'Yes.'],
+      ['A', "Now, which course were you interested in? This term we're running Italian cooking on Mondays and Thai cooking on Wednesdays."],
+      ['B', "I was planning to do Italian, but I've just started working late on Mondays, so I'd better go for Thai."],
+      ['A', "Good choice, it's very popular. The next course was due to begin on the 14th of March, but I'm afraid that one's full now. The following one starts on the 21st of March."],
+      ['B', 'The 21st is fine.'],
+      ['A', "Each session starts at half past six and finishes at nine o'clock."],
+      ['B', 'OK. And how much is it?'],
+      ['A', "For members of the centre the course is 95 pounds. For non-members it's 120 pounds."],
+      ['B', "I'm not a member, so 120 then."],
+      ['A', "That's right. Now, you'll need to bring a few things. We provide all the knives and ingredients, but please bring an apron and a container, so that you can take home what you cook."],
+      ['B', 'An apron and a container. Got it. Is there anywhere to park?'],
+      ['A', "Yes, there's a free car park behind the building. Don't try to use the main entrance on Station Road, though. The car park entrance is on Elm Street. That's E, L, M."],
+      ['B', 'Great. How do I pay?'],
+      ['A', "We used to accept cheques, but we don't any more. You can pay in cash here at reception, or online."],
+      ['B', 'Online would be easier for me.'],
+      ['A', "Fine. I'll email you a link. And just for our records, how did you hear about the course?"],
+      ['B', "Well, I'd seen a poster in the library, but what actually made me book was my neighbour. She did the course last year and loved it."],
+      ['A', "That's lovely to hear. Your booking reference is K T 4 9 8."],
+      ['B', 'K T 4 9 8. Thanks very much.'],
+      ['A', "You're welcome. See you on the 21st!"]
+    ],
+    groups: [
+      { instr: 'Questions 1–8 · Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.', qs: [
+        txt('Surname: ___', ['Marsh'], 'Spelled out by the receptionist.'),
+        txt('Phone number: ___', ['07945318260', '07945 318 260'], 'He corrected 270 to 260.'),
+        txt('Course chosen: ___ cooking', ['Thai'], 'He planned Italian but changed because he works late on Mondays.'),
+        txt('Start date: ___', ['21 March', '21st March', 'March 21', 'March 21st', '21/3', '21.3'], 'The 14 March course is full.'),
+        txt('Each session finishes at: ___', ['9', '9pm', '9 pm', '9.00', '9:00', '9 oclock', 'nine', "nine o'clock", '21:00'], '6:30 is the start time.'),
+        txt('Fee for non-members: £___', ['120'], '£95 is the members\' price.'),
+        txt('Students must bring an apron and a ___', ['container'], 'Knives and ingredients are provided.'),
+        txt('Car park entrance: ___ Street', ['Elm'], 'Station Road is the main entrance, not the car park.')
+      ] },
+      { instr: 'Questions 9–10 · Choose the correct answer.', qs: [
+        mc('How will David pay?', ['A  by cheque', 'B  in cash at reception', 'C  online'], 2, 'Cheques are no longer accepted, and he chose online.'),
+        mc('What made David book the course?', ['A  a poster in the library', 'B  his neighbour', 'C  the centre\'s website'], 1, 'He saw the poster, but his neighbour persuaded him.')
+      ] }
+    ] },
+  { id: 'L2', title: 'Set 2: Part 4 style (lecture on urban heat islands)', speakers: { A: 'Lecturer' },
+    note: 'An academic lecture. Follow the signposting words: first reason, second, consequences, what can be done.',
+    script: [
+      ['A', 'Today I want to look at a phenomenon known as the urban heat island. Put simply, cities tend to be warmer than the surrounding countryside, sometimes by as much as seven degrees at night.'],
+      ['A', 'So why does this happen? The first reason is the materials we build with. Asphalt and concrete absorb heat during the day and release it slowly after sunset. The second reason is the lack of vegetation. Trees cool the air through a process called evapotranspiration. Essentially, they release water vapour from their leaves, rather like sweating. Third, waste heat from vehicles, air conditioners and factories adds to the problem.'],
+      ['A', 'Now, you might expect the effect to be strongest at midday, when the sun is at its hottest. In fact it is most noticeable at night, when rural areas cool down quickly but cities do not.'],
+      ['A', 'What are the consequences? Researchers have linked higher urban temperatures to increased energy demand, because people use more air conditioning. Of course, air conditioning itself produces waste heat, so we end up in a vicious circle. There are also effects on health. Elderly residents are particularly vulnerable during heatwaves.'],
+      ['A', 'So what can be done? Some cities have experimented with cool roofs, which simply means painting roofs white to reflect sunlight. In one study, this reduced indoor temperatures by around two degrees. Other cities focus on green corridors, connected strips of parks and trees. Many people assume that a single large park is the most effective solution, but in fact a network of smaller green spaces spread across the city tends to cool a wider area. Finally, water features such as fountains and canals can help, although their effect is quite local, usually only within a hundred metres or so.']
+    ],
+    groups: [
+      { instr: 'Questions 1–6 · Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.', qs: [
+        txt('Cities can be up to ___ degrees warmer than the countryside at night.', ['7', 'seven']),
+        txt('Asphalt and concrete release heat slowly after ___.', ['sunset']),
+        txt('Trees cool the air through a process called ___.', ['evapotranspiration'], 'A technical word, so spelling must be exact.'),
+        txt('Waste heat comes from vehicles, air conditioners and ___.', ['factories'], 'Plural: check the -s.'),
+        txt('Elderly residents are especially vulnerable during ___.', ['heatwaves', 'heat waves', 'heatwave']),
+        txt('Cool roofs reduced indoor temperatures by about ___ degrees.', ['2', 'two'])
+      ] },
+      { instr: 'Questions 7–10 · Choose the correct answer.', qs: [
+        mc('The urban heat island effect is strongest', ['A  at midday', 'B  at night', 'C  in winter'], 1, '"You might expect midday…" is a distractor.'),
+        mc('The speaker describes air conditioning as', ['A  an effective solution', 'B  part of a vicious circle', 'C  a minor factor'], 1),
+        mc('According to the speaker, which green approach cools the widest area?', ['A  one large central park', 'B  rooftop gardens', 'C  a network of smaller green spaces'], 2, 'The large park is what "many people assume".'),
+        mc('What does the speaker say about water features?', ['A  They cool the whole city.', 'B  Their effect is only local.', 'C  They are too expensive.'], 1, '"within a hundred metres or so"')
+      ] }
+    ] }
+];
+
+let lSet = LISTENING[0], lPlays = 0;
+$('#lSet').innerHTML = LISTENING.map((s, i) => `<option value="${i}">${esc(s.title)}</option>`).join('');
+function loadListening() {
+  if (hasTTS) speechSynthesis.cancel();
+  lSet = LISTENING[+$('#lSet').value]; lPlays = 0;
+  $('#lPlays').textContent = '';
+  $('#lNote').textContent = hasTTS ? lSet.note : 'Your browser has no built-in speech, so audio cannot play. Try Chrome, Edge or Safari. Meanwhile, read the transcript as a reading exercise.';
+  renderQuiz($('#lQuiz'), lSet.groups);
+  $('#lScore').textContent = '';
+  $('#lTrans').innerHTML = lSet.script.map(([w, t]) => `<p style="margin:0 0 8px"><b>${esc(lSet.speakers[w])}:</b> ${esc(t)}</p>`).join('');
+  $('#lTransWrap').hidden = hasTTS;
+  $('#lTransWrap').open = false;
+}
+$('#lSet').addEventListener('change', loadListening);
+$('#lPlay').addEventListener('click', () => {
+  if (!hasTTS) return;
+  lPlays++;
+  $('#lPlays').textContent = lPlays === 1 ? 'Playing… (the exam plays it once)' : `Playing… (play ${lPlays}; the exam plays it once)`;
+  speakLines(lSet.script, +$('#lRate').value, () => { $('#lPlays').textContent = 'Finished. Check your answers.'; });
+});
+$('#lStop').addEventListener('click', () => { if (hasTTS) speechSynthesis.cancel(); $('#lPlays').textContent = 'Stopped.'; });
+$('#lCheck').addEventListener('click', () => { $('#lScore').textContent = checkQuiz($('#lQuiz'), lSet.groups, lSet.id); $('#lTransWrap').hidden = false; });
+$('#lReset').addEventListener('click', () => { clearQuiz($('#lQuiz')); $('#lScore').textContent = ''; });
+
+/* ---------- Dictation drill ---------- */
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const NAMES = ['Fitzgerald', 'Okonkwo', 'Hargreaves', 'Lindqvist', 'Beaumont', 'Castellano', 'Wainwright', 'Dubois', 'Mackintosh', 'Nakamura', 'Thistlewood', 'Gallagher', 'Rourke', 'Pemberton', 'Vasquez'];
+const ord = d => d + ((d % 10 === 1 && d !== 11) ? 'st' : (d % 10 === 2 && d !== 12) ? 'nd' : (d % 10 === 3 && d !== 13) ? 'rd' : 'th');
+function parseDate(s) {
+  s = s.toLowerCase();
+  const nums = s.match(/\d+/g) || [];
+  let m = MONTHS.findIndex(x => s.includes(x.slice(0, 3).toLowerCase()));
+  const d = nums.length ? +nums[0] : NaN;
+  if (m < 0 && nums.length > 1) m = +nums[1] - 1;
+  return { d, m };
+}
+let dItem = null;
+function newDrill() {
+  const t = rnd(4);
+  if (t === 0) {
+    const n = NAMES[rnd(NAMES.length)];
+    dItem = { type: 'Surname (spelled)', say: `The surname is ${n}. That's ${n.toUpperCase().split('').join(', ')}.`, check: v => cmpKey(v) === cmpKey(n), show: n };
+  } else if (t === 1) {
+    const num = '0' + Array.from({ length: 10 }, () => rnd(10)).join('');
+    const spoken = [num.slice(0, 5), num.slice(5, 8), num.slice(8)].map(g => g.split('').join(' ')).join(', ');
+    dItem = { type: 'Phone number', say: `My number is ${spoken}.`, check: v => v.replace(/\D/g, '') === num, show: num };
+  } else if (t === 2) {
+    const day = 1 + rnd(28), m = rnd(12);
+    dItem = { type: 'Date', say: `The appointment is on the ${ord(day)} of ${MONTHS[m]}.`, check: v => { const p = parseDate(v); return p.d === day && p.m === m; }, show: `${day} ${MONTHS[m]}` };
+  } else {
+    const pounds = 5 + rnd(245), p = [0, 25, 50, 75, 99][rnd(5)], val = pounds + p / 100;
+    dItem = { type: 'Price in £', say: `It costs ${pounds} pounds${p ? ' ' + p : ''}.`, check: v => Math.abs(parseFloat(v.replace(/[^0-9.]/g, '')) - val) < 0.001, show: '£' + val.toFixed(2) };
+  }
+  dItem.checked = false;
+  $('#dType').textContent = dItem.type;
+  $('#dInput').value = ''; $('#dFb').textContent = '';
+  $('#dInput').focus();
+  speakLines([['A', dItem.say]], 0.95);
+}
+function renderDrillStats() { const d = store.get('drill', { n: 0, ok: 0 }); $('#dStats').textContent = d.n ? `Total: ${d.ok} / ${d.n} correct (${Math.round(d.ok / d.n * 100)}%)` : ''; }
+$('#dNew').addEventListener('click', newDrill);
+$('#dRepeat').addEventListener('click', () => { if (dItem) speakLines([['A', dItem.say]], 0.95); });
+function checkDrill() {
+  if (!dItem) return;
+  const ok = dItem.check($('#dInput').value);
+  $('#dFb').innerHTML = ok ? '<span style="color:var(--ok);font-weight:600">✓ Correct</span>' : `<span style="color:var(--bad);font-weight:600">✗ It was: ${esc(dItem.show)}</span>`;
+  if (!dItem.checked) { const d = store.get('drill', { n: 0, ok: 0 }); d.n++; if (ok) d.ok++; store.set('drill', d); dItem.checked = true; renderDrillStats(); renderScores(); }
+}
+$('#dCheck').addEventListener('click', checkDrill);
+$('#dInput').addEventListener('keydown', e => { if (e.key === 'Enter') { if (dItem && dItem.checked) newDrill(); else checkDrill(); } });
+if (!hasTTS) { ['#dNew', '#dRepeat', '#dCheck', '#lPlay', '#lStop'].forEach(s => { $(s).disabled = true; }); }
+
+/* ================= READING ================= */
+const HEADINGS = ['i. The obstacles that have held the industry back', 'ii. A response to growing urban demand for food', 'iii. A future that depends on another sector', 'iv. The benefits claimed by supporters', 'v. A technology that turned a vision into a business', 'vi. Government subsidies for urban farms', 'vii. The history of soil-based agriculture', 'viii. How consumers feel about indoor produce'];
+const BOX2 = ['abandon', 'bilingualism', 'choose', 'costs', 'Hawaii', 'prestige', 'religious', 'schools', 'technology', 'Wales'];
+const READING = [
+  { id: 'R1', title: 'Passage 1: Growing upwards (vertical farming)', kind: 'Academic · 13 questions · 20 min',
+    paras: [
+      ['A', `As the world's population moves steadily towards cities, the question of how to feed urban residents has become increasingly pressing. Conventional agriculture already occupies a large share of the planet's ice-free land, and expanding it further would mean clearing forests and grasslands that store carbon and support biodiversity. One proposed answer is to grow food not outwards but upwards. Vertical farms stack crops in layers inside buildings, often in disused warehouses or purpose-built towers, where light, temperature, humidity and nutrients are all controlled by computer.`],
+      ['B', `The idea is not entirely new. Architects and scientists have sketched designs for multi-storey farms for decades, but it was only when light-emitting diodes (LEDs) became cheap and efficient that the concept became commercially realistic. LEDs can be tuned to emit precisely the wavelengths that plants use for photosynthesis, mainly red and blue, while wasting relatively little energy as heat. This allows lamps to be placed close to the leaves, which in turn means that shelves can be stacked tightly together.`],
+      ['C', `Supporters point to several advantages. Because crops are grown indoors, they are protected from storms, droughts and pests, so pesticides are rarely needed. Most vertical farms use hydroponic systems, in which roots sit in a nutrient solution rather than soil, and the water is recycled; operators commonly claim that they use around ninety-five per cent less water than field agriculture. Harvests can also continue all year round, regardless of season, and because farms can be built close to consumers, produce reaches shops within hours rather than days, reducing both transport emissions and food waste.`],
+      ['D', `Yet the industry has struggled financially. Several high-profile companies that attracted large investments have since closed or scaled back their operations. The central difficulty is energy. Sunlight is free; electric light is not. Heating, cooling and ventilation add further costs, and in regions where electricity is generated mainly from fossil fuels, the carbon footprint of a lettuce grown indoors may actually exceed that of one grown in a field and transported by lorry. Critics also note that the range of crops that can be grown profitably is narrow. Leafy greens and herbs, which grow quickly and are mostly edible, are well suited; staple crops such as wheat, rice and potatoes are not, as they need far more space and light relative to the food they produce.`],
+      ['E', `Whether vertical farming becomes a significant part of the food system may therefore depend less on agricultural innovation than on developments in the energy sector. Where renewable electricity is abundant and inexpensive, the economics improve considerably. Some researchers are also exploring hybrid models, such as greenhouses that combine natural daylight with supplementary LED lighting. For now, most experts see vertical farms as a complement to traditional agriculture rather than a replacement for it: a way of supplying cities with fresh, high-value produce while the bulk of the world's calories continues to come from the land.`]
+    ],
+    groups: [
+      { instr: 'Questions 1–5 · Choose the correct heading for each paragraph. There are more headings than paragraphs.', qs: [
+        sel('Paragraph A', HEADINGS, HEADINGS[1], 'Cities need more food, and growing upwards is the response.'),
+        sel('Paragraph B', HEADINGS, HEADINGS[4], 'LEDs made the idea "commercially realistic".'),
+        sel('Paragraph C', HEADINGS, HEADINGS[3], '"Supporters point to several advantages."'),
+        sel('Paragraph D', HEADINGS, HEADINGS[0], 'Energy costs and a narrow range of crops.'),
+        sel('Paragraph E', HEADINGS, HEADINGS[2], 'It "may depend… on developments in the energy sector".')
+      ] },
+      { instr: 'Questions 6–10 · Do the statements agree with the passage? Choose TRUE, FALSE or NOT GIVEN.', qs: [
+        tfng('Designs for multi-storey farms existed before LEDs became affordable.', 'TRUE', '"sketched designs… for decades, but it was only when LEDs became cheap…"'),
+        tfng('The LEDs used in vertical farms mainly emit green light.', 'FALSE', '"mainly red and blue"'),
+        tfng('Vertical farms never use pesticides.', 'FALSE', '"rarely needed" is not the same as never.'),
+        tfng('Most vertical farms are owned by supermarket chains.', 'NOT GIVEN', 'Ownership is not mentioned.'),
+        tfng('Vertical farming is well suited to growing potatoes.', 'FALSE', 'Staple crops such as potatoes "are not" suited.')
+      ] },
+      { instr: 'Questions 11–13 · Complete the sentences. Write NO MORE THAN TWO WORDS from the passage.', qs: [
+        txt('In hydroponic systems, roots sit in a ___ instead of soil.', ['nutrient solution'], 'Paragraph C'),
+        txt('The main difficulty facing the industry is ___.', ['energy'], '"The central difficulty is energy."'),
+        txt('Greenhouses that use both daylight and LEDs are examples of ___ models.', ['hybrid'], 'Paragraph E')
+      ] }
+    ] },
+  { id: 'R2', title: 'Passage 2: Why languages disappear', kind: 'Academic · 13 questions · 20 min',
+    paras: [
+      ['A', `Of the roughly seven thousand languages spoken in the world today, a large proportion are used by very small communities, and many are no longer being learned by children. Linguists consider a language endangered when transmission from parents to children breaks down, because a language that children do not acquire will, within a few generations, have no speakers at all. Estimates vary, but around forty per cent of the world's languages are thought to be at some level of risk.`],
+      ['B', `Languages rarely disappear because a community suddenly decides to abandon them. More often, the process is gradual and driven by economic and social pressure. When a dominant language is associated with education, employment and prestige, parents may conclude that their children's prospects depend on it, and switch to speaking it at home. In some historical cases the pressure was more direct: children were punished at school for using their home language. Within two or three generations, a community may move from being fully bilingual to having only a handful of elderly fluent speakers.`],
+      ['C', `Why should the loss matter? One argument is scientific. Each language represents a distinct solution to the problem of human communication, and linguists cannot fully understand the range of what is possible in human language if large parts of the evidence vanish before they are documented. Languages also encode knowledge. Communities that have lived in one place for centuries often have detailed vocabularies for local plants, animals and weather patterns, and some of this information has proved useful to biologists and ecologists. A further argument concerns identity: for many speakers, their language is bound up with oral history, song and a sense of belonging, and its loss can be experienced as a deep cultural injury.`],
+      ['D', `Not everyone accepts that language decline should always be resisted. Some economists point out that a smaller number of widely shared languages reduces the costs of communication and trade, and that individuals have the right to choose the language that best serves their ambitions. Supporters of revitalisation generally respond that the choice is rarely a free one, and that bilingualism allows people to gain access to wider opportunities without giving up their heritage.`],
+      ['E', `Efforts to reverse language decline have had mixed results, but there are notable successes. Hebrew, which for many centuries was used mainly in religious and scholarly writing, was revived as an everyday spoken language in the late nineteenth and twentieth centuries and now has millions of native speakers. In New Zealand, "language nests", preschools in which young children are immersed in Māori, have helped to increase the number of young speakers, and the model has been adopted in Hawaii and elsewhere. In Wales, bilingual education and Welsh-language broadcasting have helped to keep the language in everyday use.`],
+      ['F', `Technology offers new tools. Recordings, online dictionaries and mobile apps can make learning materials available to scattered communities, and social media allows young people to use heritage languages in modern contexts. However, researchers stress that technology cannot substitute for the most important factor of all: a language survives only if people use it in daily life, and above all, if children grow up speaking it.`]
+    ],
+    groups: [
+      { instr: 'Questions 1–3 · Choose the correct answer.', qs: [
+        mc('According to paragraph A, a language is considered endangered when', ['A  it has fewer than one thousand speakers', 'B  children are no longer learning it', 'C  it has no written form', 'D  it is not taught in schools'], 1, '"when transmission from parents to children breaks down"'),
+        mc('According to paragraph B, parents often switch to a dominant language because', ['A  the law requires them to', 'B  their own parents told them to', 'C  they believe it will improve their children\'s prospects', 'D  their home language is difficult to learn'], 2),
+        mc('The writer mentions vocabularies for local plants and weather to show that languages', ['A  can contain knowledge that is useful to scientists', 'B  are mainly concerned with nature', 'C  often describe the environment inaccurately', 'D  change quickly over time'], 0, '"useful to biologists and ecologists"')
+      ] },
+      { instr: 'Questions 4–8 · Complete the summary using words from the box.', box: BOX2, qs: [
+        sel('Some economists argue that having fewer languages lowers the ___ of communication and trade.', BOX2, 'costs'),
+        sel('They also say individuals should be free to ___ the language that suits their ambitions.', BOX2, 'choose'),
+        sel('Supporters of revitalisation reply that ___ allows people to reach wider opportunities while keeping their heritage.', BOX2, 'bilingualism'),
+        sel('Hebrew was once used mainly in ___ and scholarly writing.', BOX2, 'religious'),
+        sel('The Māori "language nest" model was later adopted in ___ and elsewhere.', BOX2, 'Hawaii', 'Wales is mentioned, but for a different approach.')
+      ] },
+      { instr: 'Questions 9–13 · Do the statements agree with the passage? Choose TRUE, FALSE or NOT GIVEN.', qs: [
+        tfng('Most endangered languages are found in Africa.', 'NOT GIVEN', 'No region is mentioned.'),
+        tfng('Some children were once punished for using their home language at school.', 'TRUE', 'Paragraph B'),
+        tfng('All economists support efforts to revive endangered languages.', 'FALSE', '"Some economists" argue against resisting decline.'),
+        tfng('Hebrew now has millions of native speakers.', 'TRUE', 'Paragraph E'),
+        tfng('Online dictionaries and apps can keep a language alive on their own.', 'FALSE', '"technology cannot substitute…"')
+      ] }
+    ] }
+];
+
+let rSet = READING[0];
+const rTimer = makeTimer($('#rTimer'));
+$('#rSet').innerHTML = READING.map((s, i) => `<option value="${i}">${esc(s.title)}</option>`).join('');
+function loadReading() {
+  rSet = READING[+$('#rSet').value];
+  $('#rKind').textContent = rSet.kind;
+  $('#rPassage').innerHTML = `<h2>${esc(rSet.title.split(': ')[1])}</h2>` + rSet.paras.map(([l, t]) => `<p><span class="par">${l}</span>${esc(t)}</p>`).join('');
+  renderQuiz($('#rQuiz'), rSet.groups);
+  $('#rScore').textContent = '';
+  rTimer.reset(1200);
+}
+$('#rSet').addEventListener('change', loadReading);
+$('#rStart').addEventListener('click', () => rTimer.start(1200));
+$('#rCheck').addEventListener('click', () => { rTimer.stop(); $('#rScore').textContent = checkQuiz($('#rQuiz'), rSet.groups, rSet.id); });
+$('#rReset').addEventListener('click', () => { clearQuiz($('#rQuiz')); $('#rScore').textContent = ''; rTimer.reset(1200); });
+
+/* ================= WRITING ================= */
+const WRITING = {
+  t2: [
+    { id: 't2-1', title: 'Opinion: compulsory community service', text: 'Some people believe that unpaid community service should be a compulsory part of high school programmes (for example, working for a charity, improving the neighbourhood or teaching sports to younger children).<br><br><b>To what extent do you agree or disagree?</b>',
+      model: `<p>Many schools now encourage students to volunteer, and some educators argue that such service should become a mandatory element of the secondary curriculum. I largely agree with this proposal, provided that the scheme is designed with sufficient flexibility.</p>
+<p>The most compelling argument in favour of compulsory service is that it exposes teenagers to realities they might otherwise never encounter. A student who spends an afternoon each week at a care home or a food bank gains first-hand insight into issues such as loneliness and poverty, which no textbook can fully convey. This experience tends to cultivate empathy and a sense of civic responsibility, qualities that benefit society long after the student has left school. Furthermore, community projects develop practical skills that employers value highly, including teamwork, reliability and the ability to communicate with people of different ages and backgrounds.</p>
+<p>Critics contend that making volunteering obligatory undermines its very purpose, since service performed under compulsion may be carried out grudgingly. They also point out that many teenagers already face heavy academic workloads, and some have family or part-time work commitments. These concerns are legitimate, but they are arguments for careful implementation rather than for abandoning the idea altogether. If students were allowed to choose from a wide range of placements, and if the time requirement were modest, perhaps two hours a week, most would be likely to find an activity they genuinely value, and the burden on their studies would be minimal.</p>
+<p>In conclusion, I believe that unpaid community service should be a required part of high school education, as its benefits for both individuals and society are considerable. However, schools should offer students meaningful choice and keep the commitment reasonable, so that the experience is seen as an opportunity rather than a chore.</p>
+<p class="small muted">Why it scores highly: the position is clear from the first paragraph to the last; the opposing view is answered, not ignored; the collocations are precise (<i>cultivate empathy, civic responsibility, careful implementation</i>); and the grammar is varied, including a conditional, relative clauses and the passive.</p>` },
+    { id: 't2-2', title: 'Discuss both views: reducing crime', text: 'Some people think that the best way to reduce crime is to give longer prison sentences. Others, however, believe there are better alternative ways of reducing crime.<br><br><b>Discuss both views and give your own opinion.</b>' },
+    { id: 't2-3', title: 'Advantages vs disadvantages: working from home', text: 'More and more people are choosing to work from home rather than in an office.<br><br><b>Do the advantages of this development outweigh the disadvantages?</b>' },
+    { id: 't2-4', title: 'Problem & solution: traffic congestion', text: 'In many cities, traffic congestion is becoming a serious problem.<br><br><b>What are the causes of this problem, and what measures could be taken to solve it?</b>' },
+    { id: 't2-5', title: 'Two-part question: celebrities vs leaders', text: 'Many young people today know more about international celebrities than about the political leaders of their own country.<br><br><b>Why is this the case? Is this a positive or negative development?</b>' },
+    { id: 't2-6', title: 'Opinion: railways vs roads', text: 'Governments should spend money on railways rather than roads.<br><br><b>To what extent do you agree or disagree?</b>' },
+    { id: 't2-7', title: 'Discuss both views: free university', text: 'Some people believe that university education should be free for everyone. Others think that students should pay for their own studies.<br><br><b>Discuss both views and give your own opinion.</b>' },
+    { id: 't2-8', title: 'Advantages vs disadvantages: AI decisions', text: 'Artificial intelligence is increasingly being used to make decisions in areas such as hiring staff and diagnosing illness.<br><br><b>Do the advantages of this outweigh the disadvantages?</b>' }
+  ],
+  a1: [
+    { id: 'a1-1', title: 'Table: household internet access', text: 'The table below shows the percentage of households with a home internet connection in four countries in 2005, 2015 and 2025.<br><b>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</b>',
+      table: { head: ['Country', '2005', '2015', '2025'], rows: [['Country A', '62%', '85%', '96%'], ['Country B', '38%', '71%', '92%'], ['Country C', '15%', '44%', '78%'], ['Country D', '8%', '22%', '51%']] },
+      model: `<p>The table compares the proportion of households with home internet access in four countries at ten-year intervals between 2005 and 2025.</p>
+<p>Overall, internet access rose substantially in all four countries over the period. Country A consistently had the highest rate, while Country D had the lowest, although the gap between the leading and trailing countries narrowed considerably.</p>
+<p>In 2005, 62% of households in Country A were connected, compared with 38% in Country B. By 2025, both had reached near-universal coverage, at 96% and 92% respectively. Country B's growth was particularly rapid in the first decade, when the figure almost doubled to 71%.</p>
+<p>The most dramatic changes, however, were seen in the two countries that started from a low base. Access in Country C rose more than fivefold, from 15% to 78%, while in Country D it climbed from just 8% to 51%, meaning that by the end of the period around half of all households there were online. Even so, Country D remained over 40 percentage points behind Country A in 2025.</p>
+<p class="small muted">Why it scores highly: the overview comes early and gives the main trends without numbers; the data is grouped logically rather than listed country by country; comparisons are exact (<i>respectively, more than fivefold, percentage points</i>); there is no opinion.</p>` },
+    { id: 'a1-2', title: 'Table: teenagers\' weekly activities', text: 'The table below shows the average number of hours per week that teenagers in one country spent on four activities in 2010 and 2025.<br><b>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</b>',
+      table: { head: ['Activity', '2010', '2025'], rows: [['Social media', '4', '15'], ['Video gaming', '6', '9'], ['Sport', '7', '5'], ['Reading for pleasure', '5', '2.5']] } },
+    { id: 'a1-3', title: 'Table: vehicle sales by type', text: 'The table below shows sales of four types of new car (in thousands) in one country in 2015, 2020 and 2025.<br><b>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</b>',
+      table: { head: ['Type', '2015', '2020', '2025'], rows: [['Petrol', '820', '640', '410'], ['Diesel', '510', '300', '140'], ['Hybrid', '60', '210', '330'], ['Electric', '10', '95', '380']] } }
+  ],
+  g1: [
+    { id: 'g1-1', title: 'Formal: lost item at a hotel', text: 'You recently stayed at a hotel and left a valuable item in your room.<br>Write a letter to the hotel manager. In your letter:<ul><li>say when you stayed at the hotel</li><li>describe the item and where you left it</li><li>explain what you would like the manager to do</li></ul>Write at least 150 words. Begin your letter: <i>Dear Sir or Madam,</i>' },
+    { id: 'g1-2', title: 'Semi-formal: noisy neighbour', text: 'Your neighbour has been making a lot of noise late at night.<br>Write a letter to your neighbour. In your letter:<ul><li>describe the problem</li><li>explain how it is affecting you</li><li>suggest a solution</li></ul>Write at least 150 words. Begin your letter: <i>Dear …,</i>' },
+    { id: 'g1-3', title: 'Formal: enquiry about a course', text: 'You would like to take a short evening course at a local college.<br>Write a letter to the college. In your letter:<ul><li>say which course you are interested in and why</li><li>ask about the timetable and fees</li><li>ask whether there are any entry requirements</li></ul>Write at least 150 words. Begin your letter: <i>Dear Sir or Madam,</i>' }
+  ]
+};
+const CHECKLISTS = {
+  t2: ['I answered every part of the question', 'My position is clear in the introduction and stays the same to the end', 'Each body paragraph has one central idea, which I extend and support with a specific example', 'I paraphrased the prompt instead of copying it', 'Linking is natural, not at the start of every sentence', 'I used precise, less common words and collocations correctly', 'No key word is repeated again and again', 'I used a range of structures: conditionals, relative clauses, passives', 'Most sentences have no grammar errors', 'Spelling and punctuation are checked', '250+ words, written in 40 minutes'],
+  a1: ['The introduction paraphrases what the chart shows', 'A clear overview states the 2–3 main trends or features (without detailed numbers)', 'Key features are supported with accurate figures', 'The data is grouped logically, not listed item by item', 'Comparisons are accurate (respectively, twice as, the highest)', 'Trend vocabulary is varied and precise', 'No opinions and no explanations of why', 'Grammar and tenses are accurate (past tense for past data)', '150+ words, written in 20 minutes'],
+  g1: ['The purpose of the letter is clear in the first 1–2 sentences', 'All three bullet points are covered fully', 'The tone stays consistent (formal or informal) throughout', 'The opening and closing are appropriate (Yours faithfully / sincerely / Best wishes)', 'Paragraphs are clear, with one per bullet point', 'Vocabulary is precise and natural for the situation', 'Most sentences have no errors', '150+ words, written in 20 minutes']
+};
+const STRUCTURES = {
+  t2: '<ol><li><b>Introduction (2 sentences):</b> rephrase the question, then give your clear position or say what the essay will cover.</li><li><b>Body 1:</b> topic sentence → explanation → specific example → link back to the question.</li><li><b>Body 2:</b> the same pattern, either a second reason or the opposing view with your rebuttal.</li><li><b>Conclusion (2 sentences):</b> restate your position in new words and summarise the main reasons. No new ideas.</li></ol><p class="small muted"><b>Discuss both views:</b> one body paragraph per view, with your opinion in the intro and conclusion. <b>Two-part question:</b> one body paragraph per question.</p>',
+  a1: '<ol><li><b>Introduction (1 sentence):</b> rephrase what the chart shows.</li><li><b>Overview (2 sentences):</b> the main trends and biggest differences, without numbers. This is the most important paragraph.</li><li><b>Body 1:</b> the first group of related data, with figures and comparisons.</li><li><b>Body 2:</b> the second group of data, with figures and comparisons.</li></ol><p class="small muted">No conclusion is needed if your overview is strong. Never add an opinion.</p>',
+  g1: '<ol><li><b>Greeting:</b> "Dear Sir or Madam" (name unknown), "Dear Mr Khan" (formal, name known), or "Dear Sam" (informal).</li><li><b>Opening:</b> the purpose of the letter in 1–2 sentences.</li><li><b>Paragraphs 2–4:</b> one bullet point each, with specific details.</li><li><b>Closing request:</b> for example, "I would be grateful if you could…" or "Let me know what you think."</li><li><b>Sign-off:</b> Yours faithfully (after Sir/Madam), Yours sincerely (after a name), Best wishes (informal), then your name.</li></ol>'
+};
+
+const wTimer = makeTimer($('#wTimer'));
+let wCur = null;
+function wPrompts() { return WRITING[$('#wType').value]; }
+function fillPromptSelect() { $('#wPrompt').innerHTML = wPrompts().map((p, i) => `<option value="${i}">${esc(p.title)}</option>`).join(''); }
+function loadWriting() {
+  const type = $('#wType').value;
+  wCur = wPrompts()[+$('#wPrompt').value || 0];
+  let html = wCur.text;
+  if (wCur.table) html += `<table><tr>${wCur.table.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr>${wCur.table.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`;
+  $('#wPromptBox').innerHTML = html;
+  $('#wText').value = store.get('draft:' + wCur.id, '');
+  $('#wChecklist').innerHTML = CHECKLISTS[type].map(c => `<label style="display:flex;gap:8px;align-items:flex-start;margin:6px 0"><input type="checkbox" style="margin-top:5px"><span>${esc(c)}</span></label>`).join('');
+  $('#wStructure').innerHTML = STRUCTURES[type];
+  $('#wModelWrap').hidden = !wCur.model;
+  $('#wModelWrap').open = false;
+  $('#wModel').innerHTML = wCur.model || '';
+  wTimer.reset(type === 't2' ? 2400 : 1200);
+  $('#wStart').textContent = type === 't2' ? 'Start 40-min timer' : 'Start 20-min timer';
+  countWords();
+}
+function countWords() {
+  const n = $('#wText').value.trim().split(/\s+/).filter(Boolean).length;
+  const target = $('#wType').value === 't2' ? 250 : 150;
+  $('#wCount').innerHTML = `<b style="color:${n >= target ? 'var(--ok)' : 'var(--muted)'}">${n} words</b> / ${target}+ needed`;
+}
+$('#wType').addEventListener('change', () => { fillPromptSelect(); loadWriting(); });
+$('#wPrompt').addEventListener('change', loadWriting);
+$('#wRandom').addEventListener('click', () => { $('#wPrompt').value = rnd(wPrompts().length); loadWriting(); });
+$('#wStart').addEventListener('click', () => wTimer.start($('#wType').value === 't2' ? 2400 : 1200));
+$('#wText').addEventListener('input', () => { store.set('draft:' + wCur.id, $('#wText').value); countWords(); });
+
+/* ================= SPEAKING ================= */
+const P1 = {
+  'Work or studies': ['Do you work or are you a student?', 'What do you enjoy most about your work or studies?', 'Is there anything you would like to change about it?', 'What would you like to do in the future?'],
+  'Hometown': ['Where is your hometown?', 'What do you like most about it?', 'How has your hometown changed in recent years?', 'Would you recommend it to visitors? Why?'],
+  'Home': ['Do you live in a house or an apartment?', 'Which is your favourite room, and why?', 'What would you like to change about your home?', 'Do you plan to live there for a long time?'],
+  'Free time': ['What do you usually do in your free time?', 'Do you prefer spending free time alone or with others?', 'Has the way you spend your free time changed since you were a child?', 'Do you think people have enough free time nowadays?'],
+  'Technology': ['What kinds of technology do you use every day?', 'Which app do you use most often?', 'Do you ever try to spend time away from your phone?', 'Is there any technology you find annoying?'],
+  'Food': ['What is your favourite kind of food?', 'Do you enjoy cooking?', 'Is there any food you disliked as a child but like now?', 'Do you prefer eating at home or eating out?'],
+  'Reading': ['Do you like reading?', 'What kinds of things do you read?', 'Do you prefer paper books or e-books?', 'Did you read much as a child?'],
+  'Weather': ['What is the weather like where you live?', 'What is your favourite season?', 'Does the weather affect your mood?', 'Has the weather in your country changed in recent years?'],
+  'Music': ['What kind of music do you like?', 'Do you listen to music while you work or study?', 'Have you ever learned to play an instrument?', 'Is music important in your culture?'],
+  'Travel': ['Do you like travelling?', 'Where did you go on your last trip?', 'Do you prefer travelling alone or in a group?', 'Where would you like to travel in the future?']
+};
+const P2 = [
+  { t: 'Describe a skill you learned that you think is useful.', b: ['what the skill is', 'when and how you learned it', 'how difficult it was to learn'], e: 'and explain why you think it is useful.',
+    p3: ['What skills do young people most need to succeed today?', 'Should schools spend more time teaching practical skills?', 'Is it better to learn a skill from a teacher or by yourself online?', 'How might artificial intelligence change which skills employers value?'] },
+  { t: 'Describe a place in your town or city where you like to relax.', b: ['where it is', 'how often you go there', 'what you do there'], e: 'and explain why it helps you relax.',
+    p3: ['Why do many people find it hard to relax nowadays?', 'Should governments create more public green spaces in cities?', 'How have leisure activities changed compared with your parents\' generation?', 'Do you think people will have more or less free time in the future?'] },
+  { t: 'Describe a person who has had a positive influence on you.', b: ['who the person is', 'how you know them', 'what they did'], e: 'and explain how they influenced you.',
+    p3: ['Who has more influence on young people: parents or friends?', 'Are celebrities good role models?', 'What qualities make a good leader?', 'Has social media changed who young people look up to?'] },
+  { t: 'Describe a time when you had to make an important decision.', b: ['what the decision was', 'when you made it', 'how you made it'], e: 'and explain how you felt about it afterwards.',
+    p3: ['What important decisions do young people have to make?', 'Is it better to make decisions quickly or slowly?', 'Should parents make decisions for their teenage children?', 'Do people have too many choices today?'] },
+  { t: 'Describe a piece of technology you would find it difficult to live without.', b: ['what it is', 'when you started using it', 'what you use it for'], e: 'and explain why it is so important to you.',
+    p3: ['How has technology changed the way people communicate?', 'Do older people find it harder to adapt to new technology? Why?', 'Is it possible to be too dependent on technology?', 'What technology will change our lives most in the next 20 years?'] },
+  { t: 'Describe a memorable journey you have made.', b: ['where you went', 'how you travelled', 'who you went with'], e: 'and explain why it was memorable.',
+    p3: ['Why do people enjoy travelling to other countries?', 'What effects does tourism have on local communities?', 'Is it better to travel independently or on a guided tour?', 'How might travel change because of environmental concerns?'] },
+  { t: 'Describe a book or film that made you think.', b: ['what it was', 'when you read or watched it', 'what it was about'], e: 'and explain why it made you think.',
+    p3: ['Do people read less than they used to? Why?', 'Should films based on true stories be completely accurate?', 'Can books and films change people\'s opinions?', 'What role should the arts play in education?'] },
+  { t: 'Describe an occasion when you helped someone.', b: ['who you helped', 'what the situation was', 'how you helped'], e: 'and explain how you felt about helping.',
+    p3: ['Why do some people volunteer to help others?', 'Should schools require students to do community service?', 'Do people help their neighbours less than in the past?', 'Whose responsibility is it to help people in need: the government\'s or individuals\'?'] }
+];
+function newP1() {
+  const topics = Object.keys(P1).sort(() => Math.random() - 0.5).slice(0, 3);
+  $('#p1List').innerHTML = topics.map(t => `<h3 style="margin-top:12px">${esc(t)}</h3><ol style="margin:4px 0">${P1[t].map(q => `<li>${esc(q)}</li>`).join('')}</ol>`).join('');
+}
+let p2i = rnd(P2.length);
+const p2Timer = makeTimer($('#p2Timer'), () => {
+  if ($('#p2Phase').textContent === 'Preparing') {
+    $('#p2Phase').textContent = 'Speak now';
+    p2Timer.start(120);
+  } else {
+    $('#p2Phase').textContent = 'Done: now try the Part 3 questions';
+  }
+});
+function newP2() {
+  p2i = (p2i + 1 + rnd(P2.length - 1)) % P2.length;
+  const c = P2[p2i];
+  $('#p2Card').innerHTML = `<b>${esc(c.t)}</b><br><span class="small">You should say:</span><ul style="margin:6px 0">${c.b.map(x => `<li>${esc(x)}</li>`).join('')}</ul>${esc(c.e)}<p class="small muted" style="margin:8px 0 0">Prep tip: note one key word per bullet plus one short story. Don't write full sentences.</p>`;
+  $('#p3List').innerHTML = c.p3.map(q => `<li>${esc(q)}</li>`).join('');
+  p2Timer.reset(60);
+  $('#p2Phase').textContent = 'Ready';
+}
+$('#p1New').addEventListener('click', newP1);
+$('#p2New').addEventListener('click', newP2);
+$('#p2Start').addEventListener('click', () => { $('#p2Phase').textContent = 'Preparing'; p2Timer.start(60); });
+
+let rec = null;
+$('#recBtn').addEventListener('click', async () => {
+  const btn = $('#recBtn');
+  if (rec && rec.state === 'recording') { rec.stop(); return; }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const chunks = [];
+    rec = new MediaRecorder(stream);
+    rec.ondataavailable = e => chunks.push(e.data);
+    rec.onstop = () => {
+      stream.getTracks().forEach(t => t.stop());
+      $('#recAudio').src = URL.createObjectURL(new Blob(chunks, { type: rec.mimeType }));
+      $('#recAudio').hidden = false;
+      btn.textContent = '● Record'; btn.classList.remove('rec');
+      $('#recMsg').textContent = 'Recording ready. Listen back critically.';
+    };
+    rec.start();
+    btn.textContent = '■ Stop recording'; btn.classList.add('rec');
+    $('#recMsg').textContent = 'Recording…';
+  } catch (e) {
+    $('#recMsg').textContent = 'The microphone is not available. Allow microphone access in your browser. If you opened the file directly from your computer and it still fails, try another browser or host the page.';
+  }
+});
+
+/* ================= VOCABULARY ================= */
+const VOCAB = [
+  ['Environment', 'mitigate', 'to make something less harmful or severe', 'Planting trees can help mitigate the effects of urban heat.'],
+  ['Environment', 'exacerbate', 'to make a problem worse', 'Rising demand for air conditioning exacerbates energy shortages.'],
+  ['Environment', 'carbon footprint', 'the amount of carbon dioxide a person or activity produces', 'Flying less is one way to reduce your carbon footprint.'],
+  ['Environment', 'renewable energy', 'energy from sources that are not used up, such as wind and solar power', 'The country now generates a third of its electricity from renewable energy.'],
+  ['Environment', 'biodiversity', 'the variety of plant and animal life in an area', 'Deforestation poses a serious threat to biodiversity.'],
+  ['Environment', 'deforestation', 'the large-scale clearing of forests', 'Deforestation is often driven by the expansion of farmland.'],
+  ['Environment', 'sustainable', 'able to continue without damaging the environment', 'Governments should promote more sustainable forms of transport.'],
+  ['Environment', 'irreversible', 'impossible to undo or change back', 'Some scientists warn that the damage may soon be irreversible.'],
+  ['Technology', 'ubiquitous', 'found everywhere', 'Smartphones have become ubiquitous, even among young children.'],
+  ['Technology', 'cutting-edge', 'the most advanced', 'The hospital uses cutting-edge imaging technology.'],
+  ['Technology', 'automation', 'the use of machines to do work previously done by people', 'Automation is likely to transform the manufacturing sector.'],
+  ['Technology', 'obsolete', 'no longer used because something newer exists', 'Many traditional skills have become obsolete.'],
+  ['Technology', 'digital divide', 'the gap between people with and without access to technology', 'Free public Wi-Fi could help narrow the digital divide.'],
+  ['Technology', 'data privacy', 'the protection of personal information', 'Concerns about data privacy have led to stricter regulations.'],
+  ['Technology', 'misinformation', 'false or inaccurate information that is spread', 'Social media platforms struggle to control misinformation.'],
+  ['Technology', 'screen time', 'time spent using devices with screens', 'Doctors advise limiting young children\'s screen time.'],
+  ['Education', 'rote learning', 'memorising through repetition rather than understanding', 'Critics argue that rote learning discourages creativity.'],
+  ['Education', 'critical thinking', 'the ability to analyse and evaluate information', 'Universities expect students to demonstrate critical thinking.'],
+  ['Education', 'vocational training', 'training for a specific trade or job', 'Vocational training can be a valuable alternative to university.'],
+  ['Education', 'tertiary education', 'education after secondary school, such as university', 'Access to tertiary education has expanded considerably.'],
+  ['Education', 'curriculum', 'the subjects taught in a school or course', 'Financial literacy should be part of the school curriculum.'],
+  ['Education', 'lifelong learning', 'continuing to learn throughout your life', 'Rapid technological change makes lifelong learning essential.'],
+  ['Education', 'academic attainment', 'the level of success a student achieves in their studies', 'Parental involvement is linked to higher academic attainment.'],
+  ['Education', 'extracurricular activities', 'activities outside normal lessons', 'Extracurricular activities help students develop teamwork skills.'],
+  ['Health', 'sedentary lifestyle', 'a way of life with little physical activity', 'Office work often leads to a sedentary lifestyle.'],
+  ['Health', 'preventive measures', 'actions taken to stop problems before they happen', 'Vaccination is one of the most effective preventive measures.'],
+  ['Health', 'life expectancy', 'the average number of years a person is expected to live', 'Life expectancy has risen steadily over the past century.'],
+  ['Health', 'well-being', 'the state of being healthy and happy', 'Regular exercise benefits both physical and mental well-being.'],
+  ['Health', 'nutritious', 'containing what the body needs to stay healthy', 'Schools should provide nutritious meals at an affordable price.'],
+  ['Health', 'detrimental', 'harmful', 'Lack of sleep can be detrimental to concentration.'],
+  ['Health', 'healthcare provision', 'the supply of medical services', 'Healthcare provision in rural areas is often inadequate.'],
+  ['Health', 'place a strain on', 'to put heavy pressure on a system or resource', 'An ageing population places a strain on public health services.'],
+  ['Work', 'work-life balance', 'the balance between time at work and personal life', 'Flexible hours can improve employees\' work-life balance.'],
+  ['Work', 'job security', 'confidence that you will keep your job', 'Many young workers value job security above salary.'],
+  ['Work', 'remote working', 'working from home or away from the office', 'Remote working reduces time spent commuting.'],
+  ['Work', 'career progression', 'moving to more senior jobs over time', 'Some employees fear that remote working limits career progression.'],
+  ['Work', 'burnout', 'exhaustion caused by long-term stress', 'Excessive workloads are a major cause of burnout.'],
+  ['Work', 'gig economy', 'a labour market based on short-term or freelance jobs', 'Delivery riders are a familiar part of the gig economy.'],
+  ['Work', 'skilled workforce', 'workers with training or expertise', 'A skilled workforce attracts foreign investment.'],
+  ['Work', 'labour shortage', 'a situation where there are not enough workers', 'The construction industry is facing a labour shortage.'],
+  ['Society', 'social cohesion', 'the sense of connection and shared values in a community', 'Community events can strengthen social cohesion.'],
+  ['Society', 'marginalised', 'excluded from society or treated as unimportant', 'Policies should support marginalised groups.'],
+  ['Society', 'income inequality', 'unequal distribution of income across a population', 'Income inequality has widened in many countries.'],
+  ['Society', 'ageing population', 'a population with a growing proportion of older people', 'An ageing population raises questions about pension funding.'],
+  ['Society', 'generation gap', 'differences in attitudes between age groups', 'Technology has arguably widened the generation gap.'],
+  ['Society', 'civic responsibility', 'the duty to take part in and contribute to community life', 'Voting is often seen as a civic responsibility.'],
+  ['Society', 'foster', 'to encourage the development of something', 'Team sports foster cooperation among children.'],
+  ['Society', 'cultural diversity', 'the presence of many different cultures', 'Large cities benefit from their cultural diversity.'],
+  ['Cities & transport', 'urban sprawl', 'the uncontrolled spread of a city into surrounding land', 'Urban sprawl increases dependence on cars.'],
+  ['Cities & transport', 'traffic congestion', 'roads overcrowded with vehicles', 'Congestion charges have reduced traffic congestion in some city centres.'],
+  ['Cities & transport', 'infrastructure', 'basic systems such as roads, transport and power supplies', 'Investment in rail infrastructure brings long-term benefits.'],
+  ['Cities & transport', 'affordable housing', 'homes that people on average incomes can pay for', 'The shortage of affordable housing forces many young adults to live with their parents.'],
+  ['Cities & transport', 'green spaces', 'areas of grass and trees in a town or city', 'Green spaces improve residents\' mental health.'],
+  ['Cities & transport', 'commute', 'the regular journey to and from work', 'A long commute can reduce productivity.'],
+  ['Cities & transport', 'pedestrianised', 'made into an area only for people walking', 'The pedestrianised centre has attracted more shoppers.'],
+  ['Cities & transport', 'overcrowding', 'too many people in one place', 'Overcrowding on public transport discourages commuters.'],
+  ['Crime & government', 'deterrent', 'something that discourages people from doing something', 'Some argue that harsh sentences act as a deterrent.'],
+  ['Crime & government', 'rehabilitation', 'helping offenders return to normal life', 'Education in prison supports rehabilitation.'],
+  ['Crime & government', 'reoffend', 'to commit another crime after being punished', 'Offenders who find work are less likely to reoffend.'],
+  ['Crime & government', 'law enforcement', 'the police and other bodies that make people obey the law', 'Law enforcement agencies increasingly use digital evidence.'],
+  ['Crime & government', 'legislation', 'laws, or the process of making laws', 'New legislation bans single-use plastics.'],
+  ['Crime & government', 'allocate funding', 'to decide to give money for a particular purpose', 'The government should allocate more funding to mental health services.'],
+  ['Crime & government', 'public expenditure', 'money spent by the government', 'Public expenditure on healthcare has risen sharply.'],
+  ['Crime & government', 'implement', 'to put a plan or law into action', 'The policy was implemented across the country last year.']
+].map(([topic, w, m, ex]) => ({ topic, w, m, ex }));
+
+let vIdx = 0, vFlip = false, known = store.get('known', {});
+const topics = [...new Set(VOCAB.map(v => v.topic))];
+$('#vTopic').innerHTML = `<option value="all">All topics (${VOCAB.length} words)</option>` + topics.map(t => `<option>${esc(t)}</option>`).join('');
+function deck() {
+  const t = $('#vTopic').value;
+  return VOCAB.filter(v => (t === 'all' || v.topic === t) && (!$('#vUnknown').checked || !known[v.w]));
+}
+function renderCard() {
+  const t = $('#vTopic').value, d = deck();
+  const inTopic = VOCAB.filter(v => t === 'all' || v.topic === t);
+  const k = inTopic.filter(v => known[v.w]).length;
+  if (!d.length) {
+    $('#vCard').innerHTML = '<div class="w">🎉</div><p>You know every word in this set. Pick another topic.</p>';
+    $('#vStats').textContent = `Known: ${k} / ${inTopic.length}`;
+    return;
+  }
+  vIdx = ((vIdx % d.length) + d.length) % d.length;
+  const c = d[vIdx];
+  $('#vCard').innerHTML = vFlip
+    ? `<div class="w">${esc(c.w)}</div><p style="margin:10px 0 4px"><b>${esc(c.m)}</b></p><p class="muted" style="margin:0"><i>${esc(c.ex)}</i></p>`
+    : `<div class="w">${esc(c.w)}</div><p class="muted small">${esc(c.topic)} · Can you use it in a sentence? Click to check.</p>`;
+  $('#vStats').textContent = `Card ${vIdx + 1} / ${d.length} · Known: ${k} / ${inTopic.length}`;
+}
+const flip = () => { vFlip = !vFlip; renderCard(); };
+$('#vCard').addEventListener('click', flip);
+$('#vCard').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+$('#vNext').addEventListener('click', () => { vIdx++; vFlip = false; renderCard(); });
+$('#vPrev').addEventListener('click', () => { vIdx--; vFlip = false; renderCard(); });
+$('#vKnow').addEventListener('click', () => {
+  const d = deck(); if (!d.length) return;
+  known[d[vIdx].w] = true; store.set('known', known);
+  if (!$('#vUnknown').checked) vIdx++; // in "unknown only" mode the card drops out, so the next card slides into place
+  vFlip = false; renderCard();
+});
+$('#vAgain').addEventListener('click', () => {
+  const d = deck(); if (!d.length) return;
+  delete known[d[vIdx].w]; store.set('known', known);
+  vIdx++; vFlip = false; renderCard();
+});
+$('#vTopic').addEventListener('change', () => { vIdx = 0; vFlip = false; renderCard(); });
+$('#vUnknown').addEventListener('change', () => { vIdx = 0; vFlip = false; renderCard(); });
+
+/* ================= CALCULATOR ================= */
+const halfBands = []; for (let b = 9; b >= 4; b -= 0.5) halfBands.push(b);
+['#cW', '#cS'].forEach((s, i) => { $(s).innerHTML = halfBands.map(b => `<option value="${b}">${fmtBand(b)}</option>`).join(''); $(s).value = i ? '7.5' : '7'; });
+function calc() {
+  const clamp = v => Math.min(40, Math.max(0, Math.round(+v || 0)));
+  const L = conv(L_TABLE, clamp($('#cL').value));
+  const R = conv($('#cRType').value === 'gt' ? GT_TABLE : AC_TABLE, clamp($('#cR').value));
+  const W = +$('#cW').value, S = +$('#cS').value;
+  const O = overallBand([L, R, W, S]);
+  $('#oL').textContent = fmtBand(L); $('#oR').textContent = fmtBand(R);
+  $('#oW').textContent = fmtBand(W); $('#oS').textContent = fmtBand(S);
+  $('#oO').textContent = fmtBand(O);
+  const avg = (L + R + W + S) / 4;
+  $('#cMsg').innerHTML = O >= 8
+    ? `<span class="okbox" style="display:block">✓ Band ${fmtBand(O)} overall (average ${avg.toFixed(3)}). You're on target for Band 8.</span>`
+    : `<span class="note" style="display:block">Band ${fmtBand(O)} overall (average ${avg.toFixed(3)}). You need an average of at least 7.75 for Band 8, which is <b>${(7.75 * 4 - (L + R + W + S)).toFixed(1)}</b> more band points across the four modules. Listening and Reading are usually the quickest to raise.</span>`;
+}
+['#cL', '#cR', '#cRType', '#cW', '#cS'].forEach(s => $(s).addEventListener('input', calc));
+
+/* ================= INIT ================= */
+renderAllPlan();
+renderScores();
+loadListening();
+renderDrillStats();
+loadReading();
+fillPromptSelect();
+loadWriting();
+newP1();
+newP2();
+renderCard();
+calc();
+go(store.get('tab', 'home'));
+</script>
+</body>
+</html>

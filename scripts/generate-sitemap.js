@@ -1,5 +1,6 @@
 const fs = require('fs');
 const { bundleMDX } = require('mdx-bundler');
+const siteUrl = process.env.NEXT_PUBLIC_WEBSITE_URL || 'https://tosif-portfolio.vercel.app';
 
 function addPage(page) {
   const path = page
@@ -13,7 +14,7 @@ function addPage(page) {
   if (route.includes('[') || route.includes('404')) return;
 
   return `  <url>
-    <loc>${`${process.env.NEXT_PUBLIC_WEBSITE_URL}${route}`}</loc>
+    <loc>${`${siteUrl}${route}`}</loc>
     <changefreq>monthly</changefreq>
   </url>`;
 }
@@ -27,7 +28,7 @@ async function addPost(post) {
   const path = post.replace('src/posts', '/testimonials').replace('.mdx', '');
 
   return `  <url>
-    <loc>${`${process.env.NEXT_PUBLIC_WEBSITE_URL}${path}`}</loc>
+    <loc>${`${siteUrl}${path}`}</loc>
     <changefreq>monthly</changefreq>
   </url>`;
 }

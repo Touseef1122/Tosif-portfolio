@@ -25,7 +25,9 @@ const App = ({ Component, pageProps }) => {
   const [state, dispatch] = useReducer(reducer, initialState);
   const { route, events, asPath } = useRouter();
   const canonicalRoute = route === '/' ? '' : `${asPath}`;
-  const isStandaloneCardRoute = route === '/card' || route.startsWith('/card/');
+  const websiteUrl = process.env.NEXT_PUBLIC_WEBSITE_URL || 'https://tosif-portfolio.vercel.app';
+  const isStandaloneCardRoute =
+    route === '/card' || route.startsWith('/card/') || route === '/ielts';
   useFoucFix();
 
   // Handle analytics pageview recording
@@ -63,7 +65,7 @@ const App = ({ Component, pageProps }) => {
         <Head>
           <link
             rel="canonical"
-            href={`${process.env.NEXT_PUBLIC_WEBSITE_URL}${canonicalRoute}`}
+            href={`${websiteUrl}${canonicalRoute}`}
           />
         </Head>
         <Component {...pageProps} />
@@ -79,7 +81,7 @@ const App = ({ Component, pageProps }) => {
             <Head>
               <link
                 rel="canonical"
-                href={`${process.env.NEXT_PUBLIC_WEBSITE_URL}${canonicalRoute}`}
+                href={`${websiteUrl}${canonicalRoute}`}
               />
             </Head>
             <VisuallyHidden

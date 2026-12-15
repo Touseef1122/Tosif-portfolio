@@ -1,42 +1,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>undefined/</loc>
+    <loc>https://tosif-portfolio.vercel.app/ielts</loc>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>undefined/card/</loc>
+    <loc>https://tosif-portfolio.vercel.app/</loc>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>undefined/contact/</loc>
+    <loc>https://tosif-portfolio.vercel.app/card/</loc>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>undefined/uses/</loc>
+    <loc>https://tosif-portfolio.vercel.app/contact/</loc>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>undefined/testimonials/</loc>
+    <loc>https://tosif-portfolio.vercel.app/testimonials/</loc>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>undefined/projects/slice/</loc>
+    <loc>https://tosif-portfolio.vercel.app/uses/</loc>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>undefined/projects/smart-sparrow/</loc>
+    <loc>https://tosif-portfolio.vercel.app/projects/slice/</loc>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>undefined/projects/volkihar-knight/</loc>
+    <loc>https://tosif-portfolio.vercel.app/projects/smart-sparrow/</loc>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>undefined/testimonials/hello-world</loc>
+    <loc>https://tosif-portfolio.vercel.app/projects/volkihar-knight/</loc>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>undefined/testimonials/modern-styling-in-react</loc>
+    <loc>https://tosif-portfolio.vercel.app/testimonials/hello-world</loc>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://tosif-portfolio.vercel.app/testimonials/modern-styling-in-react</loc>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>
